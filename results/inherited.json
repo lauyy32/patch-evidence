@@ -1,0 +1,62 @@
+[
+ {
+  "expected": "NoneType:None",
+  "input": null,
+  "line": 268,
+  "method": "Widget.id_for_label",
+  "observed": [
+   "NoneType:None",
+   "NoneType:None",
+   "NoneType:None",
+   "NoneType:None",
+   "NoneType:None",
+   "NoneType:None",
+   "NoneType:None"
+  ],
+  "opposite": 0,
+  "quote": "Return None if no ID is available",
+  "right": 0,
+  "source": "Widget.id_for_label",
+  "task": "django__django-15061",
+  "verdict": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "wrong": 0
+ },
+ {
+  "expected": "NoneType:None",
+  "input": null,
+  "line": 268,
+  "method": "MultiWidget.id_for_label",
+  "observed": [
+   "NoneType:None",
+   "NoneType:None",
+   "NoneType:None",
+   "NoneType:None",
+   "NoneType:None",
+   "str:''",
+   "NoneType:None"
+  ],
+  "opposite": 6,
+  "quote": "Return None if no ID is available",
+  "right": 0,
+  "source": "Widget.id_for_label",
+  "task": "django__django-15061",
+  "verdict": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true
+  ],
+  "wrong": 6
+ }
+]

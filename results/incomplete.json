@@ -1,0 +1,47 @@
+{
+ "astropy__astropy-6938": [
+  "20240806_SuperCoder2.0"
+ ],
+ "astropy__astropy-7746": [
+  "20240806_SuperCoder2.0"
+ ],
+ "django__django-12915": [
+  "20240908_infant_gpt4o"
+ ],
+ "django__django-14411": [
+  "20240820_honeycomb"
+ ],
+ "matplotlib__matplotlib-18869": [
+  "20241220_PatchKitty-0.9_claude-3.5-sonnet-20241022"
+ ],
+ "matplotlib__matplotlib-22835": [
+  "20241220_PatchKitty-0.9_claude-3.5-sonnet-20241022"
+ ],
+ "matplotlib__matplotlib-24334": [
+  "20241220_PatchKitty-0.9_claude-3.5-sonnet-20241022"
+ ],
+ "matplotlib__matplotlib-26020": [
+  "20240820_honeycomb"
+ ],
+ "mwaskom__seaborn-3010": [
+  "20250526_sweagent_claude-4-sonnet-20250514"
+ ],
+ "psf__requests-863": [
+  "20240620_sweagent_claude3.5sonnet"
+ ],
+ "pylint-dev__pylint-7114": [
+  "20241016_IBM-SWE-1.0"
+ ],
+ "scikit-learn__scikit-learn-25500": [
+  "20240908_infant_gpt4o"
+ ],
+ "sphinx-doc__sphinx-8506": [
+  "20250104_patched_codes_claude-3.5-sonnet-20241022"
+ ],
+ "sphinx-doc__sphinx-8801": [
+  "20250113_OrcaLoca"
+ ],
+ "sympy__sympy-19487": [
+  "20250113_OrcaLoca"
+ ]
+}

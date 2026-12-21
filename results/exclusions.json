@@ -1,0 +1,11 @@
+{
+ "counts": {
+  "duplicate": 363,
+  "no_base_or_single": 91,
+  "no_effect": 8,
+  "parse_or_context": 25
+ },
+ "ids": [
+  "django__django-11039"
+ ]
+}

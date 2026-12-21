@@ -1,0 +1,187 @@
+[
+ {
+  "base": [
+   {
+    "argument": null,
+    "reached": false
+   },
+   {
+    "argument": "",
+    "reached": false
+   },
+   {
+    "argument": "x",
+    "inserts": true,
+    "reached": true,
+    "returned": "str:'x_0'"
+   },
+   {
+    "argument": "field_1",
+    "inserts": true,
+    "reached": true,
+    "returned": "str:'field_1_0'"
+   }
+  ],
+  "client": "django/forms/boundfield.py",
+  "guard": {
+   "argument": "id_",
+   "call": 170,
+   "function": "label_tag",
+   "inner": 171,
+   "key": "for",
+   "method": "id_for_label",
+   "outer": 169,
+   "result": "id_for_label",
+   "write": 172
+  },
+  "observations": [
+   [
+    {
+     "argument": null,
+     "reached": false
+    },
+    {
+     "argument": "",
+     "reached": false
+    },
+    {
+     "argument": "x",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'x'"
+    },
+    {
+     "argument": "field_1",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'field_1'"
+    }
+   ],
+   [
+    {
+     "argument": null,
+     "reached": false
+    },
+    {
+     "argument": "",
+     "reached": false
+    },
+    {
+     "argument": "x",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'x'"
+    },
+    {
+     "argument": "field_1",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'field_1'"
+    }
+   ],
+   [
+    {
+     "argument": null,
+     "reached": false
+    },
+    {
+     "argument": "",
+     "reached": false
+    },
+    {
+     "argument": "x",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'x_0'"
+    },
+    {
+     "argument": "field_1",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'field_1_0'"
+    }
+   ],
+   [
+    {
+     "argument": null,
+     "reached": false
+    },
+    {
+     "argument": "",
+     "reached": false
+    },
+    {
+     "argument": "x",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'x'"
+    },
+    {
+     "argument": "field_1",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'field_1'"
+    }
+   ],
+   null,
+   [
+    {
+     "argument": null,
+     "reached": false
+    },
+    {
+     "argument": "",
+     "reached": false
+    },
+    {
+     "argument": "x",
+     "inserts": false,
+     "reached": true,
+     "returned": "str:''"
+    },
+    {
+     "argument": "field_1",
+     "inserts": false,
+     "reached": true,
+     "returned": "str:''"
+    }
+   ],
+   [
+    {
+     "argument": null,
+     "reached": false
+    },
+    {
+     "argument": "",
+     "reached": false
+    },
+    {
+     "argument": "x",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'x'"
+    },
+    {
+     "argument": "field_1",
+     "inserts": true,
+     "reached": true,
+     "returned": "str:'field_1'"
+    }
+   ]
+  ],
+  "right": 5,
+  "sha256": "ed84f45d349d666268b5d39c45a5e9152600a5a11e916cdeaa205a7a727d6472",
+  "target": "MultiWidget.id_for_label",
+  "task": "django__django-15061",
+  "verdict": [
+   false,
+   false,
+   false,
+   false,
+   null,
+   true,
+   false
+  ],
+  "wrong": 0
+ }
+]

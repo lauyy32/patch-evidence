@@ -1,0 +1,13 @@
+{
+ "also_adjudicated": 0,
+ "divergent_mixed": 112,
+ "divergent_pairs": 256,
+ "divergent_tasks": 20,
+ "origin_callee": 418,
+ "origin_caller": 406,
+ "origin_declaration": 3,
+ "origin_historical_test": 311,
+ "origin_issue": 1172,
+ "tasks": 191,
+ "usable_tests": 132
+}
