@@ -1,0 +1,84 @@
+{
+  "counts": {
+    "control_rows": 246060,
+    "blind_rows": 937822,
+    "unstable": 539,
+    "decisions_independent": 13504,
+    "full_pool_decisions": 422
+  },
+  "main": {
+    "Pair": {
+      "TP": 49,
+      "coverage": 380,
+      "slots": 7554,
+      "unreached_rejection": 9,
+      "exc_first": 19,
+      "value_first": 32,
+      "unique_seeds": 3069,
+      "FP": 2
+    },
+    "Diff": {
+      "TP": 59,
+      "coverage": 380,
+      "slots": 7554,
+      "unreached_rejection": 9,
+      "exc_first": 29,
+      "value_first": 32,
+      "FP": 2
+    },
+    "Diverse": {
+      "TP": 58,
+      "coverage": 389,
+      "slots": 7554,
+      "unreached_rejection": 9,
+      "exc_first": 28,
+      "value_first": 32,
+      "FP": 2
+    },
+    "Fresh": {
+      "TP": 36,
+      "coverage": 390,
+      "slots": 7554,
+      "unreached_rejection": 5,
+      "exc_first": 4,
+      "value_first": 33,
+      "FP": 1
+    },
+    "Local": {
+      "TP": 19,
+      "coverage": 380,
+      "slots": 7554,
+      "unreached_rejection": 9,
+      "exc_first": 8,
+      "value_first": 11,
+      "FP": 0
+    },
+    "NoPrefix": {
+      "TP": 51,
+      "coverage": 380,
+      "slots": 7554,
+      "unreached_rejection": 9,
+      "exc_first": 21,
+      "value_first": 32,
+      "FP": 2
+    },
+    "Amplify": {
+      "TP": 50,
+      "coverage": 380,
+      "slots": 7554,
+      "unreached_rejection": 9,
+      "exc_first": 20,
+      "value_first": 32,
+      "FP": 2
+    },
+    "Uniform": {
+      "TP": 24,
+      "coverage": 391,
+      "slots": 7554,
+      "unreached_rejection": 9,
+      "exc_first": 13,
+      "value_first": 11,
+      "FP": 0
+    }
+  }
+}

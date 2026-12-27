@@ -1,0 +1,12 @@
+{
+  "protocol.lock": 39,
+  "prediction.lock": 14,
+  "bank.json": true,
+  "predictions.csv": true,
+  "random.csv": true,
+  "orders.json": true,
+  "development.csv": true,
+  "design.csv": true,
+  "control-qc.json": true,
+  "blind-qc.json": true
+}

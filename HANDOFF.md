@@ -1,8 +1,16 @@
-# 实验交接 · 第 13 轮已揭盲
+# 实验交接 · 第 13 轮已揭盲并完成重跑审计
 
-先看[研究路线](ROADMAP.md)，再读[第 13 轮报告](amplification/REPORT.md)和[冻结协议](amplification/PLAN.md)。根目录的 REPORT.md、protocol.md、代码和 results 属于第 05 轮。其[历史交接](history/05-HANDOFF.md)提出的调用者实验已在第 06 轮完成。
+先看[研究路线](ROADMAP.md)、[第 13 轮报告](amplification/REPORT.md)、[冻结协议](amplification/PLAN.md)和[揭盲后审计](amplification/audit13/AUDIT.md)。根目录的 REPORT.md、protocol.md、代码和 results 属于第 05 轮。其[历史交接](history/05-HANDOFF.md)提出的调用者实验已在第 06 轮完成。
 
-## 从一条漏检开始接手
+**当前判断**　Pair 在七项目的等预算比较中输给 Diff 和 Diverse，两次审计复算都确认了这个结果。原库里只有 4 对同一调用位置可比较的标量浮点返回值，全部相同。即使把预算加到整库，当前观测器也没有取得 Math-2 所需的微差信号。继续调排序可以改变命中的输入，却回答不了这种信号能否帮助发现错误。
+
+## 哪些经验可以直接沿用
+
+- [局部判别与最终换选](history/07-opportunity.md)要分开。先数原首选失败且有通过者的任务，再看有多少进入复核、得到独立支持、最后换对。主指标保留所有可计分任务，并同时扣除误换。第 06 轮余下的 43 道分歧题已进入第 08 轮预测，其中 41 题可计分。[第 08 轮](history/08-selection.md)另有 43 道已入围却缺裁决证据的题，是第 09 轮开发集。两处的 43 含义不同。
+- [历史计分偏差](history/10-replay.md)有独立研究价值。294 题上只修已见的 57 组冲突，原领先者仍多 16 题。统一重算全部日志后却少 5 题。重复补丁能暴露规则漂移，估计影响还要查原来同败和提交不同补丁的记录。后续若走这条线，要检验能否从部分重复样本定位受影响的其他记录，和直接统一计分比较成本及遗漏。它解释不了第 08 轮的四次纠正。
+- [测试资格](history/11-qualification.md)和[断言值](history/12-direction.md)可用于设计观测。已判错误率下降时要查未知量。断言值、散列值和浮点末位差不能一概当成错误，先给出输入前提和独立的预期依据。
+
+## 复查预算损失时从这两条输入开始
 
 打开[十份不同判决](amplification/results/discordant.csv)。在[查询顺序](amplification/trace-sample.json)里按 arm 找到对应项。每个二元组依次是测试编号和变换编号，0 为原始输入。九份 JacksonCore-25 补丁中，Diff 的第 11 个位置是 gen1_0.test199 的 20 号变换，删除字符串末尾字符。它触发了数组越界。Pair 在同一预算下反复使用已有的六个种子，始终没有访问这条测试。剩余一份 Compress-19 的分歧来自 test21 的 14 号变换，将整数设为一。
 
@@ -17,11 +25,15 @@
 
 ## 验证与重放
 
-在克隆的仓库中运行 `python check_public.py` 和 `python amplification/verify_public.py`。在原机完整实验目录中，可用 `python -c "from lock import check; check('protocol.lock'); check('prediction.lock')"` 核实封存数据。若要从原始轨迹重算，请复制到独立目录再运行 evidence.py、selectbank.py、predict.py、score.py，最后复核锁。直接重跑 run.py 会跳过已有缓存。完整构建的输入来源与加载顺序见 [build.py](amplification/build.py) 和 [run.py](amplification/run.py)。本仓库只提供统计层的一键复核。
+在克隆的仓库中运行 `python check_public.py`、`python amplification/verify_public.py` 和 `python amplification/audit13/verify_audit.py`。最后一项的 `--source` 可读取原实验目录，核验两份锁、重数微差机会并核对重跑判决，见[原机与公开复核的区别](amplification/audit13/AUDIT.md)。如需重建预测，在独立副本运行 evidence.py、selectbank.py、predict.py、score.py，最后复核锁。直接重跑 run.py 会跳过已有缓存。完整构建的输入来源与加载顺序见 [build.py](amplification/build.py) 和 [run.py](amplification/run.py)。
 
 ## 下一轮建议，尚未执行
 
-在已揭晓的候选上，固定参考库、预算和判决，交叉比较两种排序与两种收费方式。先验证让新种子优先能否找回那十份漏检，再按缺陷留一检查收益是否依赖 JacksonCore-25。把 Diff 和 Diverse 同时保留为基线。若提升只存在于已知个案，就停止扩展这条排序规则，优先研究怎样生成库中没有的有效输入。若要声称迁移增益，另取未看结果的仓库和候选，在执行前锁定协议。不要用本次 422 份候选再次充当盲测。
+**先检验微差有什么额外价值。** Math-2 暴露了一个尚未排除的解释。即使完全忽略末位差，在相同的参数上机械地试一遍倍增，也能撞见整数溢出。原创方法需要证明微差能把有限的调用用在更有价值的输入上。
+
+1. 先从公开接口、已有测试和参考端轨迹统计哪些新缺陷有可比的数值输出、允许变换的参数和可独立核验的性质。候选结果和标签都不参与筛选。保留来源全集、入选缺陷和排除原因。若机会仍集中在单一缺陷，停止扩展数值路线，优先研究怎样从弱断言恢复可检验的行为要求。
+2. 有跨项目机会后，预先固定输入域、变换族、容差、判据、预算和比较方法。让**相同生成器关闭微差信号**，其余条件一致，另保留 Diff 和 Diverse。各策略按自己的顺序独立执行，分别报告信号触发、反例通过独立性质确认、净检出与误拒。以全部入选候选计分，按缺陷分组，保留零触发者。若无信号版本表现相当，优先归功于输入变换，不主张微差指导有效。
+3. 在已揭晓的 422 份上交叉比较排序与种子收费仍可用于诊断。检查去掉 JacksonCore-25 后还剩多少差额。该分析不能代替新缺陷上的验证，也不能直接推出无参考修复场景的选优收益。
 
 ## 每次新任务结束时
 
