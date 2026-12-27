@@ -2,9 +2,11 @@
 
 同一张评审表给两份修改打了相同的分，一份通过验收，另一份失败。我们从这个现象出发，研究怎样自动找到能区分两份实现的输入，怎样判断哪个结果符合要求，以及把有限的测试机会花在哪里才更容易纠正错误。
 
-**第一次阅读请从[逐轮研究路线](ROADMAP.md)开始。** 接续实验请读[交接说明](HANDOFF.md)，直接查看[第 14 轮报告](relations/REPORT.md)或[逐候选判决](relations/results/decisions.csv)。
+**第一次阅读请从[逐轮研究路线](ROADMAP.md)开始。** 接续实验请读[交接说明](HANDOFF.md)，直接查看[第 15 轮报告](contracts/REPORT.md)或[逐版本判决](contracts/semantic.csv)。
 
-**最新发现**　在三个新项目的 255 份候选上，差异引导改变了 77 份候选的测试集合，主预算下没有改变任何判决。开启和关闭引导都检出 4 份，去重差分检出 9 份。揭盲后独立检查发现，两份归档错误候选在一条拒绝它们的输入上反而符合 XPath 1.0。补丁标签与具体理由要分别验证。
+**最新发现**　七个仓库的 28 个发布版本上，独立恢复的规则在合成库中追平了 Rust 和同行投票。1,854 个错误输出中有 1,764 个来自同一种十进制整除规则。在独立维护的官方留出套件中，去重后答对 213/214，却因一次规则适用范围判断错误，误指 26 个实现。评估判据需要把每一次错答会造成多少错误决定算进去。
+
+**第 14 轮**　在三个新项目的 255 份候选上，差异引导改变了 77 份候选的测试集合，主预算下没有改变任何判决。开启和关闭引导都检出 4 份，去重差分检出 9 份。揭盲后独立检查发现，两份归档错误候选在一条拒绝它们的输入上反而符合 XPath 1.0。补丁标签与具体理由要分别验证。
 
 ## 目前知道了什么
 
@@ -20,21 +22,24 @@
 
 | 入口 | 内容 |
 |---|---|
-| [研究路线](ROADMAP.md) | 从安全补丁评审到通用程序修复的 14 轮问题、证据和转向 |
+| [研究路线](ROADMAP.md) | 从安全补丁评审到通用程序修复的 15 轮问题、证据和转向 |
 | [历史报告](history/)和[计分表](history/tables/) | 旧报告保留当时的结论，部分原始文件只在各轮本地工作目录中 |
 | [第 05 轮原首页](history/05-README.md)与[报告](REPORT.md) | 根目录原有 Python 代码、evidence 和 results 对应的 191 题实验 |
 | [第 13 轮](amplification/) | Java 观测器、测试库构建、排序、协议锁、预测锁、盲测计分及差异样本 |
 | [第 13 轮审计](amplification/audit13/AUDIT.md) | [逐缺陷观测](amplification/audit13/observability.csv)、[两套输入库的逐候选判决](amplification/audit13/regrades.csv)和复算代码 |
 | [第 14 轮](relations/REPORT.md) | [论文精读](relations/READING.md)、[冻结协议](relations/PLAN.md)、[结果复算](relations/REPLAY.md)和[独立语义核验](relations/results/standard.csv) |
+| [第 15 轮](contracts/REPORT.md) | [相关研究](contracts/RELATED.md)、[冻结方案](contracts/PLAN.md)、[外部面板](contracts/external.csv)与[程序复算](contracts/REPLAY.md) |
 | [交接说明](HANDOFF.md) | 续跑位置、必须保持的比较条件、尚未解决的问题和下轮记录格式 |
 
-在仓库根目录使用 Python 3.10 或更高版本执行以下命令。四项统计复核只依赖标准库，需保留 Python 断言。
+在仓库根目录使用 Python 3.10 或更高版本执行以下命令。下列复核只依赖标准库，需保留 Python 断言。
 
 ```bash
 python check_public.py
 python amplification/verify_public.py
 python amplification/audit13/verify_audit.py
 python relations/verify_public.py
+python contracts/verify.py
+python contracts/explain.py check
 ```
 
-第一项核对第 05 轮的候选、配对及汇总。第二项复算第 13 轮的预算、检出、误拒和方法对比。第三项比较原判决和审计中的两次重算，核对可观测性分母。第四项复算第 14 轮全部预算的配对比较、见证映射和检出上限。原机重放见[第 13 轮审计](amplification/audit13/AUDIT.md)与[第 14 轮复算](relations/REPLAY.md)。
+第一项核对第 05 轮的候选、配对及汇总。第二项复算第 13 轮的预算、检出、误拒和方法对比。第三项比较原判决和审计中的两次重算，核对可观测性分母。第四项复算第 14 轮全部预算的配对比较、见证映射和检出上限。原机重放见[第 13 轮审计](amplification/audit13/AUDIT.md)与[第 14 轮复算](relations/REPLAY.md)。最后两项复核第 15 轮的输出、统计与证据最小性。
