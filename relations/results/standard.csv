@@ -1,0 +1,163 @@
+﻿task,seed,mode,expr_json,arm,expected,jaxp,observed,agrees,status
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""((';CU/Gi' > ';CU/Gi') >= ';CU/Gi')""",fix,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""((';CU/Gi' > ';CU/Gi') >= ';CU/Gi')""",bug,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""((';CU/Gi' > ';CU/Gi') >= ';CU/Gi')""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""((';CU/Gi' > ';CU/Gi') >= ';CU/Gi')""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""((';CU/Gi' > ';CU/Gi') >= ';CU/Gi')""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""((';CU/Gi' > ';CU/Gi') >= ';CU/Gi')""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' ;CU/Gi ' > ' ;CU/Gi ') >= ' ;CU/Gi ')""",fix,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' ;CU/Gi ' > ' ;CU/Gi ') >= ' ;CU/Gi ')""",bug,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' ;CU/Gi ' > ' ;CU/Gi ') >= ' ;CU/Gi ')""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' ;CU/Gi ' > ' ;CU/Gi ') >= ' ;CU/Gi ')""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' ;CU/Gi ' > ' ;CU/Gi ') >= ' ;CU/Gi ')""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' ;CU/Gi ' > ' ;CU/Gi ') >= ' ;CU/Gi ')""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,2,"""((';CU/GI' > ';CU/GI') >= ';CU/GI')""",fix,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,2,"""((';CU/GI' > ';CU/GI') >= ';CU/GI')""",bug,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,2,"""((';CU/GI' > ';CU/GI') >= ';CU/GI')""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,2,"""((';CU/GI' > ';CU/GI') >= ';CU/GI')""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,2,"""((';CU/GI' > ';CU/GI') >= ';CU/GI')""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,2,"""((';CU/GI' > ';CU/GI') >= ';CU/GI')""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""((';cu/gi' > ';cu/gi') >= ';cu/gi')""",fix,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""((';cu/gi' > ';cu/gi') >= ';cu/gi')""",bug,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""((';cu/gi' > ';cu/gi') >= ';cu/gi')""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""((';cu/gi' > ';cu/gi') >= ';cu/gi')""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""((';cu/gi' > ';cu/gi') >= ';cu/gi')""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""((';cu/gi' > ';cu/gi') >= ';cu/gi')""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""((';CU/Gi0' > ';CU/Gi0') >= ';CU/Gi0')""",fix,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""((';CU/Gi0' > ';CU/Gi0') >= ';CU/Gi0')""",bug,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""((';CU/Gi0' > ';CU/Gi0') >= ';CU/Gi0')""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""((';CU/Gi0' > ';CU/Gi0') >= ';CU/Gi0')""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""((';CU/Gi0' > ';CU/Gi0') >= ';CU/Gi0')""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""((';CU/Gi0' > ';CU/Gi0') >= ';CU/Gi0')""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""((';CU/Gi;CU/Gi' > ';CU/Gi;CU/Gi') >= ';CU/Gi;CU/Gi')""",fix,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""((';CU/Gi;CU/Gi' > ';CU/Gi;CU/Gi') >= ';CU/Gi;CU/Gi')""",bug,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""((';CU/Gi;CU/Gi' > ';CU/Gi;CU/Gi') >= ';CU/Gi;CU/Gi')""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""((';CU/Gi;CU/Gi' > ';CU/Gi;CU/Gi') >= ';CU/Gi;CU/Gi')""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""((';CU/Gi;CU/Gi' > ';CU/Gi;CU/Gi') >= ';CU/Gi;CU/Gi')""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""((';CU/Gi;CU/Gi' > ';CU/Gi;CU/Gi') >= ';CU/Gi;CU/Gi')""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""((';CU/Gi\n' > ';CU/Gi\n') >= ';CU/Gi\n')""",fix,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""((';CU/Gi\n' > ';CU/Gi\n') >= ';CU/Gi\n')""",bug,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""((';CU/Gi\n' > ';CU/Gi\n') >= ';CU/Gi\n')""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""((';CU/Gi\n' > ';CU/Gi\n') >= ';CU/Gi\n')""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""((';CU/Gi\n' > ';CU/Gi\n') >= ';CU/Gi\n')""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""((';CU/Gi\n' > ';CU/Gi\n') >= ';CU/Gi\n')""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,14,"""((';CU/G' > ';CU/G') >= ';CU/G')""",fix,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,14,"""((';CU/G' > ';CU/G') >= ';CU/G')""",bug,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,14,"""((';CU/G' > ';CU/G') >= ';CU/G')""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,14,"""((';CU/G' > ';CU/G') >= ';CU/G')""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,14,"""((';CU/G' > ';CU/G') >= ';CU/G')""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,14,"""((';CU/G' > ';CU/G') >= ';CU/G')""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,0,"""('' >= ('' < ''))""",fix,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,0,"""('' >= ('' < ''))""",bug,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,0,"""('' >= ('' < ''))""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,0,"""('' >= ('' < ''))""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,0,"""('' >= ('' < ''))""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,0,"""('' >= ('' < ''))""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,1,"""('  ' >= ('  ' < '  '))""",fix,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,1,"""('  ' >= ('  ' < '  '))""",bug,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,1,"""('  ' >= ('  ' < '  '))""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,1,"""('  ' >= ('  ' < '  '))""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,1,"""('  ' >= ('  ' < '  '))""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,1,"""('  ' >= ('  ' < '  '))""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,4,"""('0' >= ('0' < '0'))""",fix,1,true,B0,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,4,"""('0' >= ('0' < '0'))""",bug,1,true,B0,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,4,"""('0' >= ('0' < '0'))""",v01351b7a6522d7,1,true,B0,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,4,"""('0' >= ('0' < '0'))""",v53c8174639df85,1,true,B0,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,4,"""('0' >= ('0' < '0'))""",v78acec78a72bc3,1,true,B0,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,4,"""('0' >= ('0' < '0'))""",v7b3d07764ab548,1,true,B0,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,13,"""('\n' >= ('\n' < '\n'))""",fix,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,13,"""('\n' >= ('\n' < '\n'))""",bug,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,13,"""('\n' >= ('\n' < '\n'))""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,13,"""('\n' >= ('\n' < '\n'))""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,13,"""('\n' >= ('\n' < '\n'))""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,13,"""('\n' >= ('\n' < '\n'))""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,14,"""('x' >= ('x' < 'x'))""",fix,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,14,"""('x' >= ('x' < 'x'))""",bug,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,14,"""('x' >= ('x' < 'x'))""",v01351b7a6522d7,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,14,"""('x' >= ('x' < 'x'))""",v53c8174639df85,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,14,"""('x' >= ('x' < 'x'))""",v78acec78a72bc3,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test4,14,"""('x' >= ('x' < 'x'))""",v7b3d07764ab548,0,false,B0,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""('2' >= ('2' <= '2'))""",fix,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""('2' >= ('2' <= '2'))""",bug,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""('2' >= ('2' <= '2'))""",v01351b7a6522d7,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""('2' >= ('2' <= '2'))""",v53c8174639df85,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""('2' >= ('2' <= '2'))""",v78acec78a72bc3,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""('2' >= ('2' <= '2'))""",v7b3d07764ab548,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,1,"""(' 2 ' >= (' 2 ' <= ' 2 '))""",fix,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,1,"""(' 2 ' >= (' 2 ' <= ' 2 '))""",bug,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,1,"""(' 2 ' >= (' 2 ' <= ' 2 '))""",v01351b7a6522d7,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,1,"""(' 2 ' >= (' 2 ' <= ' 2 '))""",v53c8174639df85,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,1,"""(' 2 ' >= (' 2 ' <= ' 2 '))""",v78acec78a72bc3,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,1,"""(' 2 ' >= (' 2 ' <= ' 2 '))""",v7b3d07764ab548,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,4,"""('20' >= ('20' <= '20'))""",fix,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,4,"""('20' >= ('20' <= '20'))""",bug,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,4,"""('20' >= ('20' <= '20'))""",v01351b7a6522d7,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,4,"""('20' >= ('20' <= '20'))""",v53c8174639df85,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,4,"""('20' >= ('20' <= '20'))""",v78acec78a72bc3,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,4,"""('20' >= ('20' <= '20'))""",v7b3d07764ab548,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,5,"""('' >= ('' <= ''))""",fix,0,false,B1,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,5,"""('' >= ('' <= ''))""",bug,0,false,B1,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,5,"""('' >= ('' <= ''))""",v01351b7a6522d7,0,false,B1,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,5,"""('' >= ('' <= ''))""",v53c8174639df85,0,false,B1,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,5,"""('' >= ('' <= ''))""",v78acec78a72bc3,0,false,B0,1,assert
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,5,"""('' >= ('' <= ''))""",v7b3d07764ab548,0,false,B0,1,assert
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,6,"""('22' >= ('22' <= '22'))""",fix,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,6,"""('22' >= ('22' <= '22'))""",bug,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,6,"""('22' >= ('22' <= '22'))""",v01351b7a6522d7,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,6,"""('22' >= ('22' <= '22'))""",v53c8174639df85,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,6,"""('22' >= ('22' <= '22'))""",v78acec78a72bc3,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,6,"""('22' >= ('22' <= '22'))""",v7b3d07764ab548,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,13,"""('2\n' >= ('2\n' <= '2\n'))""",fix,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,13,"""('2\n' >= ('2\n' <= '2\n'))""",bug,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,13,"""('2\n' >= ('2\n' <= '2\n'))""",v01351b7a6522d7,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,13,"""('2\n' >= ('2\n' <= '2\n'))""",v53c8174639df85,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,13,"""('2\n' >= ('2\n' <= '2\n'))""",v78acec78a72bc3,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,13,"""('2\n' >= ('2\n' <= '2\n'))""",v7b3d07764ab548,1,true,B1,1,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,14,"""('' >= ('' <= ''))""",fix,0,false,B1,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,14,"""('' >= ('' <= ''))""",bug,0,false,B1,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,14,"""('' >= ('' <= ''))""",v01351b7a6522d7,0,false,B1,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,14,"""('' >= ('' <= ''))""",v53c8174639df85,0,false,B1,0,ok
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,14,"""('' >= ('' <= ''))""",v78acec78a72bc3,0,false,B0,1,assert
+JxPath-10,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,14,"""('' >= ('' <= ''))""",v7b3d07764ab548,0,false,B0,1,assert
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""(('R' < 'R') >= 'R')""",fix,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""(('R' < 'R') >= 'R')""",bug,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""(('R' < 'R') >= 'R')""",v0231cb41200d68,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""(('R' < 'R') >= 'R')""",v1486fba64cfe7f,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""(('R' < 'R') >= 'R')""",v5288cd9a8f1589,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,0,"""(('R' < 'R') >= 'R')""",vaeb9a94d2ed71c,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' R ' < ' R ') >= ' R ')""",fix,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' R ' < ' R ') >= ' R ')""",bug,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' R ' < ' R ') >= ' R ')""",v0231cb41200d68,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' R ' < ' R ') >= ' R ')""",v1486fba64cfe7f,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' R ' < ' R ') >= ' R ')""",v5288cd9a8f1589,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,1,"""((' R ' < ' R ') >= ' R ')""",vaeb9a94d2ed71c,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""(('r' < 'r') >= 'r')""",fix,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""(('r' < 'r') >= 'r')""",bug,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""(('r' < 'r') >= 'r')""",v0231cb41200d68,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""(('r' < 'r') >= 'r')""",v1486fba64cfe7f,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""(('r' < 'r') >= 'r')""",v5288cd9a8f1589,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,3,"""(('r' < 'r') >= 'r')""",vaeb9a94d2ed71c,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""(('R0' < 'R0') >= 'R0')""",fix,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""(('R0' < 'R0') >= 'R0')""",bug,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""(('R0' < 'R0') >= 'R0')""",v0231cb41200d68,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""(('R0' < 'R0') >= 'R0')""",v1486fba64cfe7f,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""(('R0' < 'R0') >= 'R0')""",v5288cd9a8f1589,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,4,"""(('R0' < 'R0') >= 'R0')""",vaeb9a94d2ed71c,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""(('RR' < 'RR') >= 'RR')""",fix,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""(('RR' < 'RR') >= 'RR')""",bug,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""(('RR' < 'RR') >= 'RR')""",v0231cb41200d68,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""(('RR' < 'RR') >= 'RR')""",v1486fba64cfe7f,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""(('RR' < 'RR') >= 'RR')""",v5288cd9a8f1589,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,6,"""(('RR' < 'RR') >= 'RR')""",vaeb9a94d2ed71c,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""(('R\n' < 'R\n') >= 'R\n')""",fix,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""(('R\n' < 'R\n') >= 'R\n')""",bug,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""(('R\n' < 'R\n') >= 'R\n')""",v0231cb41200d68,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""(('R\n' < 'R\n') >= 'R\n')""",v1486fba64cfe7f,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""(('R\n' < 'R\n') >= 'R\n')""",v5288cd9a8f1589,0,false,B0,1,ok
+JxPath-20,gen1_0.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test3,13,"""(('R\n' < 'R\n') >= 'R\n')""",vaeb9a94d2ed71c,0,false,B0,1,ok
+JxPath-20,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""(2 <= (2 < 2))""",fix,0,false,B0,1,ok
+JxPath-20,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""(2 <= (2 < 2))""",bug,0,false,B0,1,ok
+JxPath-20,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""(2 <= (2 < 2))""",v0231cb41200d68,0,false,B0,1,ok
+JxPath-20,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""(2 <= (2 < 2))""",v1486fba64cfe7f,0,false,B0,1,ok
+JxPath-20,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""(2 <= (2 < 2))""",v5288cd9a8f1589,0,false,B0,1,ok
+JxPath-20,gen2_1.org.apache.commons.jxpath.ri.compiler.CoreOperationRelationalExpression_ESTest.test5,0,"""(2 <= (2 < 2))""",vaeb9a94d2ed71c,0,false,B0,1,ok
