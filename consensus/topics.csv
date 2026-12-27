@@ -1,0 +1,74 @@
+domain,topic,n,judges,floor,topMiss,unknownInPanel,shared
+markdown,ATX headings,18,012,1.0,0,0,0
+markdown,Autolinks,19,012,1.0,0,0,0
+markdown,Backslash escapes,13,012,1.0,0,0,0
+markdown,Blank lines,1,012,1.0,0,0,0
+markdown,Block quotes,25,012,1.0,0,0,0
+markdown,Code spans,22,012,1.0,0,0,0
+markdown,Emphasis and strong emphasis,132,012,1.0,0,0,0
+markdown,Entity and numeric character references,17,012,1.0,0,0,0
+markdown,Fenced code blocks,29,012,1.0,0,0,0
+markdown,HTML blocks,44,012,1.0,0,0,0
+markdown,Hard line breaks,15,012,1.0,0,0,0
+markdown,Images,22,012,1.0,0,0,0
+markdown,Indented code blocks,12,012,1.0,0,0,0
+markdown,Inlines,1,012,1.0,0,0,0
+markdown,Link reference definitions,27,012,1.0,0,0,0
+markdown,Links,90,012,1.0,0,0,0
+markdown,List items,48,012,1.0,0,0,0
+markdown,Lists,26,012,1.0,0,0,0
+markdown,Paragraphs,8,012,1.0,0,0,0
+markdown,Precedence,1,012,1.0,0,0,0
+markdown,Raw HTML,20,012,1.0,0,0,0
+markdown,Setext headings,27,012,1.0,0,0,0
+markdown,Soft line breaks,2,012,1.0,0,0,0
+markdown,Tabs,11,012,1.0,0,0,0
+markdown,Textual content,3,012,1.0,0,0,0
+markdown,Thematic breaks,19,012,1.0,0,0,0
+grapheme,context,400,431,1.0,0,0,0
+grapheme,pair,364,402,0.9775,0,0,0
+toml,array,49,432,0.9880341880341881,0,0,0
+toml,bool,16,432,0.988673139158576,0,0,0
+toml,comment,6,432,0.9888535031847133,0,0,0
+toml,control,36,431,0.9966555183946488,0,0,0
+toml,datetime,42,432,0.9915540540540541,0,0,0
+toml,empty-crlf.toml,1,432,0.9889415481832543,0,0,0
+toml,empty-lf.toml,1,432,0.9889415481832543,0,0,0
+toml,empty-nothing.toml,1,432,0.9889415481832543,0,0,0
+toml,empty-space.toml,1,432,0.9889415481832543,0,0,0
+toml,empty-tab.toml,1,432,0.9889415481832543,0,0,0
+toml,encoding,6,432,0.9888535031847133,0,0,0
+toml,example.toml,1,432,0.9889415481832543,0,0,0
+toml,float,57,432,0.9878682842287695,0,0,0
+toml,implicit-and-explicit-after.toml,1,432,0.9889415481832543,0,0,0
+toml,implicit-and-explicit-before.toml,1,432,0.9889415481832543,0,0,0
+toml,implicit-groups.toml,1,432,0.9889415481832543,0,0,0
+toml,inline-table,40,431,0.98989898989899,0,0,0
+toml,integer,48,432,0.9897610921501706,0,0,0
+toml,key,93,432,0.9870609981515711,0,0,0
+toml,local-date,13,432,0.9919484702093397,0,0,0
+toml,local-datetime,14,432,0.9919354838709677,0,0,0
+toml,local-time,9,432,0.9888,0,0,0
+toml,multibyte.toml,1,432,0.9889415481832543,0,0,0
+toml,newline-crlf.toml,1,432,0.9889415481832543,0,0,0
+toml,newline-lf.toml,1,432,0.9889415481832543,0,0,0
+toml,spec-example-1-compact.toml,1,432,0.9889415481832543,0,0,0
+toml,spec-example-1.toml,1,432,0.9889415481832543,0,0,0
+toml,string,99,432,0.9869158878504672,0,0,0
+toml,table,92,432,0.9870848708487084,0,0,0
+uri,Additional Examples 1,13,413,0.9230769230769231,0,0,0
+uri,Additional Examples 2,2,413,0.9304347826086956,0,0,0
+uri,Additional Examples 3: Empty Variables,6,410,0.9369369369369369,0,0,0
+uri,Additional Examples 4: Numeric Keys,5,413,0.9285714285714286,0,0,0
+uri,Additional Examples 5: Explode Combinations,4,413,0.9292035398230089,0,0,0
+uri,Additional Examples 6: Reserved Expansion,12,413,0.9809523809523809,0,0,0
+uri,Additional Examples 7: Prefix Modifiers with Multibyte Characters,8,413,0.9357798165137615,0,0,0
+uri,Additional Examples 8: Literal Encoding,3,413,0.9385964912280702,0,0,0
+uri,Level 1 Examples,3,413,0.9298245614035088,0,0,0
+uri,Level 2 Examples,4,413,0.9292035398230089,0,0,0
+uri,Level 3 Examples,16,413,0.9207920792079208,0,0,0
+uri,Level 4 Examples,41,413,0.8947368421052632,0,0,0
+week,cycle,4000,410,1.0,0,0,0
+week,early,990,413,1.0,0,0,0
+semver,large,195,012,0.9655172413793104,2,135,0
+semver,ordinary,435,023,0.7897435897435897,0,0,0

@@ -1,0 +1,14 @@
+domain,ix,source,fold,engines,floor,isTop,otherCorrect,pyCorrect,normalizedCorrect
+grapheme,757,786,0,graphemer|graphemesplit|grapheme-splitter,0.9765494137353434,False,2,1,1
+grapheme,762,791,0,graphemer|graphemesplit|grapheme-splitter,0.9765494137353434,False,2,1,1
+grapheme,763,792,1,graphemer|graphemesplit|grapheme-splitter,0.9740680713128039,False,2,1,1
+grapheme,756,785,2,graphemer|graphemesplit|grapheme-splitter,0.9805194805194806,False,2,1,1
+grapheme,759,788,2,graphemer|graphemesplit|grapheme-splitter,0.9805194805194806,False,2,1,1
+grapheme,761,790,2,graphemer|graphemesplit|grapheme-splitter,0.9805194805194806,False,2,1,1
+grapheme,758,787,4,graphemer|graphemesplit|grapheme-splitter,0.975,False,2,1,1
+grapheme,760,789,4,graphemer|graphemesplit|grapheme-splitter,0.975,False,2,1,1
+uri,104,Additional Examples 6: Reserved Expansion/10,0,uritemplate|uri-templates|uri-template,0.9139784946236559,False,2,1,0
+uri,95,Additional Examples 6: Reserved Expansion/1,2,uritemplate|uri-templates|uri-template,0.9247311827956989,False,2,1,0
+uri,94,Additional Examples 6: Reserved Expansion/0,3,uritemplate|uri-templates|uri-template,0.9354838709677419,False,2,1,0
+uri,103,Additional Examples 6: Reserved Expansion/9,3,uritemplate|uri-templates|uri-template,0.9354838709677419,False,2,1,0
+semver,195,6-7,1,semver|compare-versions|semver-compare-lite,0.8995983935742972,True,0,2,3
