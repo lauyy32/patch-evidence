@@ -1,4 +1,12 @@
-# 实验交接 · 第 13 轮已揭盲并完成重跑审计
+# 实验交接 · 第 14 轮已揭盲并完成复算
+
+先读[本轮报告](relations/REPORT.md)、[冻结方案](relations/PLAN.md)、[逐候选结果](relations/results/decisions.csv)与[重放说明](relations/REPLAY.md)。[论文精读](relations/READING.md)说明为何要把找出相关输入与验证其作用分开。
+
+**当前判断**　相同生成器下，起始差异改变了 77 份候选的查询集合，主预算未改变任何判决。Guide 与 Off 检出 4/241，Diverse 检出 9/241，均误拒 0/14。全库性质上限 7，只调整搜索顺序已无法追平。冻结 FullDiff 误走性质分支，正确的补充上限为 coverage.csv 的 full_direct，共 13 份。所有 255 份现已揭盲，不能继续作为新盲测。
+
+**下一步**　优先验证具体反例能否指明谁错。以 JxPath-10 的 test5 为开发例，见 [标准对照](relations/results/standard.csv)。缺陷版、修复版和原断言共同给出与 XPath 1.0 相反的结果。两个归档错误补丁恰好在此输入上符合标准。保留补丁标签，单列见证的语义方向。独立检查目前只覆盖两个缺陷的纯比较表达式。后续应先检验外部规范与项目契约的适配性，再决定是否值得在新样本上扩展。不要把未触发的浮点微差信号写成已有跨项目成效。
+
+## 第 13 轮历史交接
 
 先看[研究路线](ROADMAP.md)、[第 13 轮报告](amplification/REPORT.md)、[冻结协议](amplification/PLAN.md)和[揭盲后审计](amplification/audit13/AUDIT.md)。根目录的 REPORT.md、protocol.md、代码和 results 属于第 05 轮。其[历史交接](history/05-HANDOFF.md)提出的调用者实验已在第 06 轮完成。
 
@@ -27,7 +35,7 @@
 
 在克隆的仓库中运行 `python check_public.py`、`python amplification/verify_public.py` 和 `python amplification/audit13/verify_audit.py`。最后一项的 `--source` 可读取原实验目录，核验两份锁、重数微差机会并核对重跑判决，见[原机与公开复核的区别](amplification/audit13/AUDIT.md)。如需重建预测，在独立副本运行 evidence.py、selectbank.py、predict.py、score.py，最后复核锁。直接重跑 run.py 会跳过已有缓存。完整构建的输入来源与加载顺序见 [build.py](amplification/build.py) 和 [run.py](amplification/run.py)。
 
-## 下一轮建议，尚未执行
+## 第 13 轮结束时的建议（由第 14 轮部分检验）
 
 **先检验微差有什么额外价值。** Math-2 暴露了一个尚未排除的解释。即使完全忽略末位差，在相同的参数上机械地试一遍倍增，也能撞见整数溢出。原创方法需要证明微差能把有限的调用用在更有价值的输入上。
 
