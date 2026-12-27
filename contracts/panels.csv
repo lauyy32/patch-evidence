@@ -1,0 +1,15 @@
+repo,subset,valid,error,early_wrong,early_abstain,early_net,late_wrong,late_abstain,late_net,mix_wrong,mix_abstain,mix_net
+ajv,all,8928,384,24,456,360,0,0,384,313344,774144,1259520
+ajv,without_multipleOf,6792,0,0,0,0,0,0,0,0,0,0
+jsonschema,all,8928,0,24,552,-24,0,0,0,368640,940032,-368640
+jsonschema,without_multipleOf,6792,0,0,0,0,0,0,0,0,0,0
+@cfworker/json-schema,all,8928,450,0,24,432,0,0,450,18432,55296,1783296
+@cfworker/json-schema,without_multipleOf,6792,0,0,0,0,0,0,0,0,0,0
+@exodus/schemasafe,all,6696,0,18,414,-18,0,0,0,41472,940032,-41472
+@exodus/schemasafe,without_multipleOf,5094,0,0,0,0,0,0,0,0,0,0
+@hyperjump/json-schema,all,8928,450,0,24,432,0,0,450,18432,55296,1783296
+@hyperjump/json-schema,without_multipleOf,6792,0,0,0,0,0,0,0,0,0,0
+json-schema-library,all,8928,114,0,576,90,0,0,114,317952,953856,107520
+json-schema-library,without_multipleOf,6792,90,0,0,90,0,0,90,0,0,368640
+z-schema,all,8928,456,0,120,432,0,0,456,69120,207360,1757184
+z-schema,without_multipleOf,6792,0,0,0,0,0,0,0,0,0,0
