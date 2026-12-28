@@ -1,0 +1,7 @@
+task,tool,reg,observed,withdrawn,newVeto,behaviorPass,acceptedBefore,acceptedAfter,afterIfStyleVeto,net
+scikit-learn__scikit-learn-14087,OpenHands,none,0,0,0,1,1,1,1,0
+sympy__sympy-23262,OpenHands,none,0,0,0,1,1,1,1,0
+scikit-learn__scikit-learn-14087,CodeStory,none,0,0,1,0,1,0,0,1
+sympy__sympy-23262,CodeStory,none,1,1,0,1,0,1,1,1
+scikit-learn__scikit-learn-14087,LearnByInteract,none,7,0,1,0,0,0,0,0
+sympy__sympy-23262,LearnByInteract,coding_conventions,6,6,0,1,0,1,0,1

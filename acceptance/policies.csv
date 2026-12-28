@@ -1,0 +1,12 @@
+sample,method,n,denied,knownBad,caught,knownGood,overruled,undecided,deniedUncertain,unreviewed
+primary,regression,723,67,22,11,4,0,51,0,646
+primary,hardDiff,723,282,22,22,4,4,51,51,646
+primary,twoFiles,723,255,22,22,4,3,51,49,646
+primary,referencePassOnly,723,235,22,21,4,3,51,45,646
+primary,referencePassOrUnknown,723,246,22,22,4,3,51,47,646
+common,regression,190,21,8,6,1,0,17,0,164
+common,hardDiff,190,83,8,8,1,1,17,17,164
+common,twoFiles,190,74,8,8,1,1,17,17,164
+common,referencePassOnly,190,70,8,8,1,1,17,17,164
+common,referencePassOrUnknown,190,74,8,8,1,1,17,17,164
+common,twoGenerators,190,106,8,8,1,1,17,17,164

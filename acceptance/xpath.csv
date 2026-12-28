@@ -1,0 +1,9 @@
+task,arm,correct,inputs,before,after,other,initial,revised
+JxPath-10,v01351b7a6522d7,1,20,0,3,0,0,1
+JxPath-10,v53c8174639df85,0,20,0,3,0,0,1
+JxPath-10,v78acec78a72bc3,0,20,2,1,0,1,1
+JxPath-10,v7b3d07764ab548,0,20,2,1,0,1,1
+JxPath-20,v0231cb41200d68,0,7,0,0,5,1,1
+JxPath-20,v1486fba64cfe7f,0,7,0,0,0,0,0
+JxPath-20,v5288cd9a8f1589,0,7,0,0,0,0,0
+JxPath-20,vaeb9a94d2ed71c,0,7,0,0,5,1,1
