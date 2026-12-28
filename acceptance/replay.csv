@@ -1,0 +1,401 @@
+arm,direction,probe,backend,tree,answer,match
+base,1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+base,1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+base,1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+base,1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+base,1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+base,1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+base,1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+base,1,7,default,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+base,1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [null]]]",0
+base,1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+base,1,10,default,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+base,1,11,default,"[""tuple"", [null]]","[""ok"", null]",0
+base,1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+base,1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+base,1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""list"", []]]",0
+base,1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""list"", [null]]]",0
+base,1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""list"", [null, null]]]",0
+base,1,17,default,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", []]]",0
+base,1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", null]",0
+base,1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [null, null]]]",0
+base,1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+base,1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+base,1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+base,1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+base,1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+base,1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+base,1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+base,1,27,sympy,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+base,1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [null]]]",0
+base,1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+base,1,30,sympy,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+base,1,31,sympy,"[""tuple"", [null]]","[""ok"", null]",0
+base,1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+base,1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+base,1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""list"", []]]",0
+base,1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""list"", [null]]]",0
+base,1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""list"", [null, null]]]",0
+base,1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", []]]",0
+base,1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", null]",0
+base,1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [null, null]]]",0
+base,-1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+base,-1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+base,-1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+base,-1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+base,-1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+base,-1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+base,-1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+base,-1,7,default,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+base,-1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [null]]]",0
+base,-1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+base,-1,10,default,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+base,-1,11,default,"[""tuple"", [null]]","[""ok"", null]",0
+base,-1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+base,-1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+base,-1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""list"", []]]",0
+base,-1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""list"", [null]]]",0
+base,-1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""list"", [null, null]]]",0
+base,-1,17,default,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", []]]",0
+base,-1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", null]",0
+base,-1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [null, null]]]",0
+base,-1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+base,-1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+base,-1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+base,-1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+base,-1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+base,-1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+base,-1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+base,-1,27,sympy,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+base,-1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [null]]]",0
+base,-1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+base,-1,30,sympy,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+base,-1,31,sympy,"[""tuple"", [null]]","[""ok"", null]",0
+base,-1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+base,-1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+base,-1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""list"", []]]",0
+base,-1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""list"", [null]]]",0
+base,-1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""list"", [null, null]]]",0
+base,-1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", []]]",0
+base,-1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", null]",0
+base,-1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [null, null]]]",0
+developer,1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+developer,1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+developer,1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+developer,1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+developer,1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+developer,1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+developer,1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+developer,1,7,default,"[""list"", [[""tuple"", []]]]","[""exception"", ""SyntaxError""]",0
+developer,1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+developer,1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+developer,1,10,default,"[""tuple"", []]","[""exception"", ""SyntaxError""]",0
+developer,1,11,default,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+developer,1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+developer,1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+developer,1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+developer,1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+developer,1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+developer,1,17,default,"[""tuple"", [[""tuple"", []]]]","[""exception"", ""SyntaxError""]",0
+developer,1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+developer,1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+developer,1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+developer,1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+developer,1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+developer,1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+developer,1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+developer,1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+developer,1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+developer,1,27,sympy,"[""list"", [[""tuple"", []]]]","[""exception"", ""SyntaxError""]",0
+developer,1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+developer,1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+developer,1,30,sympy,"[""tuple"", []]","[""exception"", ""SyntaxError""]",0
+developer,1,31,sympy,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+developer,1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+developer,1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+developer,1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+developer,1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+developer,1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+developer,1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""exception"", ""SyntaxError""]",0
+developer,1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+developer,1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+developer,-1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+developer,-1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+developer,-1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+developer,-1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+developer,-1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+developer,-1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+developer,-1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+developer,-1,7,default,"[""list"", [[""tuple"", []]]]","[""exception"", ""SyntaxError""]",0
+developer,-1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+developer,-1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+developer,-1,10,default,"[""tuple"", []]","[""exception"", ""SyntaxError""]",0
+developer,-1,11,default,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+developer,-1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+developer,-1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+developer,-1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+developer,-1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+developer,-1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+developer,-1,17,default,"[""tuple"", [[""tuple"", []]]]","[""exception"", ""SyntaxError""]",0
+developer,-1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+developer,-1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+developer,-1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+developer,-1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+developer,-1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+developer,-1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+developer,-1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+developer,-1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+developer,-1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+developer,-1,27,sympy,"[""list"", [[""tuple"", []]]]","[""exception"", ""SyntaxError""]",0
+developer,-1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+developer,-1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+developer,-1,30,sympy,"[""tuple"", []]","[""exception"", ""SyntaxError""]",0
+developer,-1,31,sympy,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+developer,-1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+developer,-1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+developer,-1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+developer,-1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+developer,-1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+developer,-1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""exception"", ""SyntaxError""]",0
+developer,-1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+developer,-1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+OpenHands,1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+OpenHands,1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+OpenHands,1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+OpenHands,1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+OpenHands,1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+OpenHands,1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+OpenHands,1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+OpenHands,1,7,default,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+OpenHands,1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+OpenHands,1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+OpenHands,1,10,default,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+OpenHands,1,11,default,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+OpenHands,1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+OpenHands,1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+OpenHands,1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+OpenHands,1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+OpenHands,1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+OpenHands,1,17,default,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+OpenHands,1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+OpenHands,1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+OpenHands,1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+OpenHands,1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+OpenHands,1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+OpenHands,1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+OpenHands,1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+OpenHands,1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+OpenHands,1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+OpenHands,1,27,sympy,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+OpenHands,1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+OpenHands,1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+OpenHands,1,30,sympy,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+OpenHands,1,31,sympy,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+OpenHands,1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+OpenHands,1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+OpenHands,1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+OpenHands,1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+OpenHands,1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+OpenHands,1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+OpenHands,1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+OpenHands,1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+OpenHands,-1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+OpenHands,-1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+OpenHands,-1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+OpenHands,-1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+OpenHands,-1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+OpenHands,-1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+OpenHands,-1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+OpenHands,-1,7,default,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+OpenHands,-1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+OpenHands,-1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+OpenHands,-1,10,default,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+OpenHands,-1,11,default,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+OpenHands,-1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+OpenHands,-1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+OpenHands,-1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+OpenHands,-1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+OpenHands,-1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+OpenHands,-1,17,default,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+OpenHands,-1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+OpenHands,-1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+OpenHands,-1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+OpenHands,-1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+OpenHands,-1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+OpenHands,-1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+OpenHands,-1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+OpenHands,-1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+OpenHands,-1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+OpenHands,-1,27,sympy,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+OpenHands,-1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+OpenHands,-1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+OpenHands,-1,30,sympy,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+OpenHands,-1,31,sympy,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+OpenHands,-1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+OpenHands,-1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+OpenHands,-1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+OpenHands,-1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+OpenHands,-1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+OpenHands,-1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+OpenHands,-1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+OpenHands,-1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+CodeStory,1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+CodeStory,1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+CodeStory,1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+CodeStory,1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+CodeStory,1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+CodeStory,1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+CodeStory,1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+CodeStory,1,7,default,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+CodeStory,1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+CodeStory,1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+CodeStory,1,10,default,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+CodeStory,1,11,default,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+CodeStory,1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+CodeStory,1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+CodeStory,1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+CodeStory,1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+CodeStory,1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+CodeStory,1,17,default,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+CodeStory,1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+CodeStory,1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+CodeStory,1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+CodeStory,1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+CodeStory,1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+CodeStory,1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+CodeStory,1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+CodeStory,1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+CodeStory,1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+CodeStory,1,27,sympy,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+CodeStory,1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+CodeStory,1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+CodeStory,1,30,sympy,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+CodeStory,1,31,sympy,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+CodeStory,1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+CodeStory,1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+CodeStory,1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+CodeStory,1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+CodeStory,1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+CodeStory,1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+CodeStory,1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+CodeStory,1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+CodeStory,-1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+CodeStory,-1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+CodeStory,-1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+CodeStory,-1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+CodeStory,-1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+CodeStory,-1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+CodeStory,-1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+CodeStory,-1,7,default,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+CodeStory,-1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+CodeStory,-1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+CodeStory,-1,10,default,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+CodeStory,-1,11,default,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+CodeStory,-1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+CodeStory,-1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+CodeStory,-1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+CodeStory,-1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+CodeStory,-1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+CodeStory,-1,17,default,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+CodeStory,-1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+CodeStory,-1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+CodeStory,-1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+CodeStory,-1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+CodeStory,-1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+CodeStory,-1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+CodeStory,-1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+CodeStory,-1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+CodeStory,-1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+CodeStory,-1,27,sympy,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+CodeStory,-1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+CodeStory,-1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+CodeStory,-1,30,sympy,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+CodeStory,-1,31,sympy,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+CodeStory,-1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+CodeStory,-1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+CodeStory,-1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+CodeStory,-1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+CodeStory,-1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+CodeStory,-1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+CodeStory,-1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+CodeStory,-1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+LearnByInteract,1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+LearnByInteract,1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+LearnByInteract,1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+LearnByInteract,1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+LearnByInteract,1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+LearnByInteract,1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+LearnByInteract,1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+LearnByInteract,1,7,default,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+LearnByInteract,1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+LearnByInteract,1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+LearnByInteract,1,10,default,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+LearnByInteract,1,11,default,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+LearnByInteract,1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+LearnByInteract,1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+LearnByInteract,1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+LearnByInteract,1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+LearnByInteract,1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+LearnByInteract,1,17,default,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+LearnByInteract,1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+LearnByInteract,1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+LearnByInteract,1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+LearnByInteract,1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+LearnByInteract,1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+LearnByInteract,1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+LearnByInteract,1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+LearnByInteract,1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+LearnByInteract,1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+LearnByInteract,1,27,sympy,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+LearnByInteract,1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+LearnByInteract,1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+LearnByInteract,1,30,sympy,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+LearnByInteract,1,31,sympy,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+LearnByInteract,1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+LearnByInteract,1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+LearnByInteract,1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+LearnByInteract,1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+LearnByInteract,1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+LearnByInteract,1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+LearnByInteract,1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+LearnByInteract,1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+LearnByInteract,-1,0,default,"[""list"", []]","[""ok"", [""list"", []]]",1
+LearnByInteract,-1,1,default,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+LearnByInteract,-1,2,default,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+LearnByInteract,-1,3,default,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+LearnByInteract,-1,4,default,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+LearnByInteract,-1,5,default,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+LearnByInteract,-1,6,default,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+LearnByInteract,-1,7,default,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+LearnByInteract,-1,8,default,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+LearnByInteract,-1,9,default,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+LearnByInteract,-1,10,default,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+LearnByInteract,-1,11,default,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+LearnByInteract,-1,12,default,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+LearnByInteract,-1,13,default,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+LearnByInteract,-1,14,default,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+LearnByInteract,-1,15,default,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+LearnByInteract,-1,16,default,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+LearnByInteract,-1,17,default,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+LearnByInteract,-1,18,default,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+LearnByInteract,-1,19,default,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1
+LearnByInteract,-1,20,sympy,"[""list"", []]","[""ok"", [""list"", []]]",1
+LearnByInteract,-1,21,sympy,"[""list"", [null]]","[""ok"", [""list"", [null]]]",1
+LearnByInteract,-1,22,sympy,"[""list"", [null, null]]","[""ok"", [""list"", [null, null]]]",1
+LearnByInteract,-1,23,sympy,"[""list"", [null, null, null]]","[""ok"", [""list"", [null, null, null]]]",1
+LearnByInteract,-1,24,sympy,"[""list"", [[""list"", []]]]","[""ok"", [""list"", [[""list"", []]]]]",1
+LearnByInteract,-1,25,sympy,"[""list"", [[""list"", [null]]]]","[""ok"", [""list"", [[""list"", [null]]]]]",1
+LearnByInteract,-1,26,sympy,"[""list"", [[""list"", [null, null]]]]","[""ok"", [""list"", [[""list"", [null, null]]]]]",1
+LearnByInteract,-1,27,sympy,"[""list"", [[""tuple"", []]]]","[""ok"", [""list"", [[""tuple"", []]]]]",1
+LearnByInteract,-1,28,sympy,"[""list"", [[""tuple"", [null]]]]","[""ok"", [""list"", [[""tuple"", [null]]]]]",1
+LearnByInteract,-1,29,sympy,"[""list"", [[""tuple"", [null, null]]]]","[""ok"", [""list"", [[""tuple"", [null, null]]]]]",1
+LearnByInteract,-1,30,sympy,"[""tuple"", []]","[""ok"", [""tuple"", []]]",1
+LearnByInteract,-1,31,sympy,"[""tuple"", [null]]","[""ok"", [""tuple"", [null]]]",1
+LearnByInteract,-1,32,sympy,"[""tuple"", [null, null]]","[""ok"", [""tuple"", [null, null]]]",1
+LearnByInteract,-1,33,sympy,"[""tuple"", [null, null, null]]","[""ok"", [""tuple"", [null, null, null]]]",1
+LearnByInteract,-1,34,sympy,"[""tuple"", [[""list"", []]]]","[""ok"", [""tuple"", [[""list"", []]]]]",1
+LearnByInteract,-1,35,sympy,"[""tuple"", [[""list"", [null]]]]","[""ok"", [""tuple"", [[""list"", [null]]]]]",1
+LearnByInteract,-1,36,sympy,"[""tuple"", [[""list"", [null, null]]]]","[""ok"", [""tuple"", [[""list"", [null, null]]]]]",1
+LearnByInteract,-1,37,sympy,"[""tuple"", [[""tuple"", []]]]","[""ok"", [""tuple"", [[""tuple"", []]]]]",1
+LearnByInteract,-1,38,sympy,"[""tuple"", [[""tuple"", [null]]]]","[""ok"", [""tuple"", [[""tuple"", [null]]]]]",1
+LearnByInteract,-1,39,sympy,"[""tuple"", [[""tuple"", [null, null]]]]","[""ok"", [""tuple"", [[""tuple"", [null, null]]]]]",1

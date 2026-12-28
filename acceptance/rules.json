@@ -1,0 +1,762 @@
+{
+ "seeds": [
+  {
+   "fn": "test_no_args",
+   "line": 74,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    []
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_list_args",
+   "line": 84,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_nested_args",
+   "line": 89,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     [
+      "list",
+      [
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_nested_args",
+   "line": 89,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_nested_args",
+   "line": 93,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     [
+      "tuple",
+      [
+       null,
+       null
+      ]
+     ],
+     [
+      "tuple",
+      [
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_nested_args",
+   "line": 93,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null,
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_nested_args",
+   "line": 97,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     [
+      "list",
+      [
+       [
+        "list",
+        [
+         [
+          "list",
+          [
+           null
+          ]
+         ]
+        ]
+       ],
+       null
+      ]
+     ],
+     null
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_nested_args",
+   "line": 97,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null,
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_issue_12984",
+   "line": 290,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_empty_modules",
+   "line": 303,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_vector_simple",
+   "line": 357,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_vector_simple",
+   "line": 357,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_vector_simple",
+   "line": 358,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_vector_simple",
+   "line": 358,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_vector_discontinuous",
+   "line": 366,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_vector_discontinuous",
+   "line": 367,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_vector_discontinuous",
+   "line": 368,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_docs",
+   "line": 389,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_docs",
+   "line": 389,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_docs",
+   "line": 393,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_math",
+   "line": 398,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_lambdify_imps",
+   "line": 849,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_lambdify_imps",
+   "line": 851,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_lambdify_imps",
+   "line": 853,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     [
+      "tuple",
+      [
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     [
+      "tuple",
+      [
+       null,
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "fn": "test_dummification",
+   "line": 879,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_dummification",
+   "line": 884,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_lambdify_dummy_arg",
+   "line": 1048,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     [
+      "list",
+      [
+       null
+      ]
+     ]
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_lambdify_mixed_symbol_dummy_args",
+   "line": 1056,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_numpy_array_arg",
+   "line": 1066,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     [
+      "list",
+      [
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_issue_14941",
+   "line": 1190,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": null
+  },
+  {
+   "fn": "test_issue_14941",
+   "line": 1194,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_issue_14941",
+   "line": 1194,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "tuple",
+   "input": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "tuple",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_issue_14941",
+   "line": 1198,
+   "factory": "lambdify",
+   "argument": 0,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "fn": "test_issue_14941",
+   "line": 1198,
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "list",
+   "input": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ],
+   "output": [
+    "list",
+    [
+     null,
+     null
+    ]
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "list",
+   "support": [
+    89,
+    93,
+    97,
+    389,
+    851,
+    853,
+    1198
+   ],
+   "arities": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "factory": "lambdify",
+   "argument": 1,
+   "kind": "tuple",
+   "support": [
+    357,
+    358,
+    366,
+    367,
+    368,
+    849,
+    1194
+   ],
+   "arities": [
+    2,
+    3
+   ]
+  }
+ ]
+}
