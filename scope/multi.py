@@ -64,7 +64,11 @@ def run(stage):
  import learn
  learn.cohort=lambda g:rr if g=='other' else cohort(g)
  learn.arms={m:learn.arms[m] for m in ('peer','select','loose','gold','joint','freq','full','vote','blind')}
+ # learn.run has a literal matrix('test'). Redirect only that input to the external measurements.
+ original=learn.matrix
+ learn.matrix=lambda g:original('other' if g=='test' else g)
  learn.run('other')
+ assert {(r['key'],r['uid']) for r in read('other_pred.csv')}=={(r['key'],u) for r in rr for u in load(P('other/plans')/r['key'])}
  assert len(read('other_pred.csv'))==sum(r['n'] for r in res)
  P('multi.lock').write_text(json.dumps({p:sha(p) for p in ['multi_get.py','multi.py','multi_sources.json','multi_cohort.csv','multi_plan.csv','multi_observe.csv','other_pred.csv','EXTERNAL.md','pred.lock','multi_grade.py']},sort_keys=True,indent=2)+'\n')
 if __name__=='__main__':
