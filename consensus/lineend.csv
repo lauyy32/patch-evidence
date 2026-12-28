@@ -1,0 +1,9 @@
+engine,phase,frozenMiss,outputEolOnly,residual
+commonmark,A,0,0,0
+commonmark,B,5,0,5
+markdown-it,A,0,0,0
+markdown-it,B,0,0,0
+micromark,A,98,98,0
+micromark,B,98,98,0
+marked,A,6,0,6
+marked,B,6,0,6
