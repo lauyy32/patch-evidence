@@ -1,4 +1,14 @@
-# 实验交接 · 第 16 轮两次冻结均已揭盲
+# 实验交接 · 第 17 轮已完成机会调查和两次同题扩展
+
+先看[报告](acceptance/REPORT.md)、[原方案](acceptance/PLAN.md)和[逐候选验收变化](acceptance/pivots.csv)。根目录运行 `python -B acceptance/verify.py`，预期含 `877 876 4921 7803` 和 `Grid arms 18 OK`。本机 round17 记录原实验，独立快照 round17-replay.zip 的来源、校验和及中断重试见[重放说明](acceptance/REPLAY.md)。
+
+**可复用的结果**　两题六份候选按功能改判三份，若风格也否决则改判两份。撤销差异必须同时保留其他成立的否决。SymPy 的[结构提取](acceptance/shape.py)和 scikit-learn 的[文档提取](acceptance/extract.py)均需人工指定入口。前者可由历史通过者投票追平，后者可由开发者数组输入追平。同行执行有额外开销，数组对照与标签共享实现。这些对照没有统一的等预算排名。
+
+**分母与冻结**　[主样本](acceptance/flow.csv)中 876 份非空，153 份缺主差分记录。215 份仅因差异被拒的候选中，200 份人工未定或未审。与参考一致的候选也可能出错。两题均由事后调查选出，[结构](acceptance/EXTENSION.md)与[网格](acceptance/GRID.md)扩展只冻结了同题新候选的执行方案。两组都已揭盲，不能并入主样本计算发生率。
+
+**主线判断**　有两种可执行的局部判据，尚未达到三个项目各两个独立任务的启动条件。要验证自动恢复的独有价值，下一批任务应在看候选输出前从修复前材料选定判据，同时覆盖有分歧和无分歧的提交，逐份核验其他否决并记录放弃。保留异常跳过、历史通过者投票和等价输入改写作对照。现有两题继续增加变体不能检验这项主张。
+
+## 第 16 轮历史交接
 
 先看[本轮报告](consensus/REPORT.md)、[第一次冻结](consensus/PLAN.md)、[第二次冻结](consensus/CHALLENGE.md)与[复算](consensus/REPLAY.md)。在根目录运行 `python -B consensus/verify.py`，预期为 `OK 7787 22749`。本机 round16 有双序原始输出，同级 round16-replay.zip 为独立快照。
 

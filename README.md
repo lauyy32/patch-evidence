@@ -2,7 +2,9 @@
 
 同一张评审表给两份修改打了相同的分，一份通过验收，另一份失败。我们从这个现象出发，研究怎样自动找到能区分两份实现的输入，怎样判断哪个结果符合要求，以及把有限的测试机会花在哪里才更容易纠正错误。
 
-**第一次阅读请从[逐轮研究路线](ROADMAP.md)开始。** 接续实验请读[交接说明](HANDOFF.md)，本轮见[第 16 轮报告](consensus/REPORT.md)、[14 条逐项改进](consensus/changed.csv)和[复算说明](consensus/REPLAY.md)。
+**第一次阅读请从[逐轮研究路线](ROADMAP.md)开始。** 接续实验请读[交接说明](HANDOFF.md)，本轮见[第 17 轮报告](acceptance/REPORT.md)、[六份候选逐项改判](acceptance/pivots.csv)和[复算说明](acceptance/REPLAY.md)。
+
+**第 17 轮**　在 723 份有差分记录的真实补丁中，沿参考失败的线索追查到两个项目各一个任务。按项目契约复核六份候选，保留其他功能否决后撤销两次误拒，新增一次拒绝。把风格也作为硬条件则只改变两项。两种受限恢复器在同题扩展中均追平各自最强对照。现有数据无法估计参考与候选共同出错的频率。
 
 **第 16 轮**　在六域 7,530 条合格原题中，按其他折准确率选出的前三个参考同错 0 次。其他合格组合有 12 条同错，单个最强参考全部答对。一次调用的规范化在 7,301 条压力输入上多答对 14 条，改用另一位并列第一的 Markdown 实现后只剩 9 条，全部来自 SemVer。七个新 Python 项目的净增益为零。
 
@@ -24,7 +26,7 @@
 
 | 入口 | 内容 |
 |---|---|
-| [研究路线](ROADMAP.md) | 从安全补丁评审到通用程序修复的 16 轮问题、证据和转向 |
+| [研究路线](ROADMAP.md) | 从安全补丁评审到通用程序修复的 17 轮问题、证据和转向 |
 | [历史报告](history/)和[计分表](history/tables/) | 旧报告保留当时的结论，部分原始文件只在各轮本地工作目录中 |
 | [第 05 轮原首页](history/05-README.md)与[报告](REPORT.md) | 根目录原有 Python 代码、evidence 和 results 对应的 191 题实验 |
 | [第 13 轮](amplification/) | Java 观测器、测试库构建、排序、协议锁、预测锁、盲测计分及差异样本 |
@@ -32,6 +34,7 @@
 | [第 14 轮](relations/REPORT.md) | [论文精读](relations/READING.md)、[冻结协议](relations/PLAN.md)、[结果复算](relations/REPLAY.md)和[独立语义核验](relations/results/standard.csv) |
 | [第 15 轮](contracts/REPORT.md) | [相关研究](contracts/RELATED.md)、[冻结方案](contracts/PLAN.md)、[外部面板](contracts/external.csv)与[程序复算](contracts/REPLAY.md) |
 | [第 16 轮](consensus/REPORT.md) | [调研](consensus/RELATED.md)、[共错调查](consensus/PLAN.md)、[配对冻结](consensus/CHALLENGE.md)、[逐实现对照](consensus/effects.csv)及[复算](consensus/REPLAY.md) |
+| [第 17 轮](acceptance/REPORT.md) | [调研](acceptance/RELATED.md)、[机会调查](acceptance/PLAN.md)、[结构扩展](acceptance/EXTENSION.md)、[网格扩展](acceptance/GRID.md)和[复算](acceptance/REPLAY.md) |
 | [交接说明](HANDOFF.md) | 续跑位置、必须保持的比较条件、尚未解决的问题和下轮记录格式 |
 
 在仓库根目录使用 Python 3.10 或更高版本执行以下命令。下列复核只依赖标准库，需保留 Python 断言。
@@ -44,6 +47,7 @@ python relations/verify_public.py
 python contracts/verify.py
 python contracts/explain.py check
 python consensus/verify.py
+python -B acceptance/verify.py
 ```
 
-第一项核对第 05 轮的候选、配对及汇总。第二项复算第 13 轮的预算、检出、误拒和方法对比。第三项比较原判决和审计中的两次重算，核对可观测性分母。第四项复算第 14 轮全部预算的配对比较、见证映射和检出上限。原机重放见[第 13 轮审计](amplification/audit13/AUDIT.md)与[第 14 轮复算](relations/REPLAY.md)。第五和第六项复核第 15 轮的输出、统计与证据最小性。最后一项复算第 16 轮的参考选择、共同错误和规范化收益。
+第一项核对第 05 轮的候选、配对及汇总。第二项复算第 13 轮的预算、检出、误拒和方法对比。第三项比较原判决和审计中的两次重算，核对可观测性分母。第四项复算第 14 轮全部预算的配对比较、见证映射和检出上限。原机重放见[第 13 轮审计](amplification/audit13/AUDIT.md)与[第 14 轮复算](relations/REPLAY.md)。第五和第六项复核第 15 轮的输出、统计与证据最小性。第七项复算第 16 轮的参考选择、共同错误和规范化收益。最后一项复算第 17 轮的判决、两组同题扩展和历史对照。
