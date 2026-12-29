@@ -1,0 +1,9 @@
+policy,method,base,positions,used,passed,failed,conflict,unknown,tasks,repos,win,loss,net,micro,macro
+frozen,select,peer,2542,2504,1300,1204,17,21,480,244,27,16,11,0.004393,0.0029067
+frozen,joint,gold,2542,2504,1300,1204,17,21,480,244,15,16,-1,-0.0003994,-0.0004836
+frozen,blind,vote,2542,2504,1300,1204,17,21,480,244,42,44,-2,-0.0007987,-0.0008383
+frozen,full,freq,2542,2504,1300,1204,17,21,480,244,18,21,-3,-0.0011981,-0.0008358
+require_completed_if_listed,select,peer,2542,2502,1300,1202,17,23,480,244,27,16,11,0.0043965,0.0029067
+require_completed_if_listed,joint,gold,2542,2502,1300,1202,17,23,480,244,15,16,-1,-0.0003997,-0.0004836
+require_completed_if_listed,blind,vote,2542,2502,1300,1202,17,23,480,244,42,44,-2,-0.0007994,-0.0008383
+require_completed_if_listed,full,freq,2542,2502,1300,1202,17,23,480,244,18,21,-3,-0.001199,-0.0008358
