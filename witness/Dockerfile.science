@@ -1,0 +1,4 @@
+FROM patch-evidence19:extra
+RUN python -m pip install -q --retries 2 pyarrow 'numpy>=2.1' cvxpy netcdf4 strenum lxml obstore obspec_utils zarr xarray universal-pathlib ujson paramiko requests-unixsocket pygeoif
+RUN python -m pip install -q --retries 2 meshkernel transformers pygeofilter || python -m pip install -q --retries 2 transformers meshkernel
+RUN python -m pip install -q --retries 2 chromadb || echo "optional chromadb unavailable"

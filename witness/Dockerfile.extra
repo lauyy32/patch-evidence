@@ -1,0 +1,3 @@
+FROM patch-evidence19:base
+RUN python -m pip install -q --retries 2 lark wasmtime z3-solver mmh3 strictyaml pyparsing tenacity pyroaring zstandard argcomplete palettable sly sqlglot openpyxl defusedxml fastapi email-validator click-option-group more-itertools networkx arrow pytz Babel pyproj shapely sqlalchemy tinydb psycopg2-binary lxml
+RUN python -m pip install -q --retries 2 schemathesis fusesoc

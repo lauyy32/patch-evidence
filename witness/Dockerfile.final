@@ -1,0 +1,4 @@
+FROM patch-evidence19:science
+RUN python -m pip install -q --retries 2 pycdlib pint resolvelib hypothesis-jsonschema hypothesis-graphql jsonschema-rs nicegui versioningit qcodes tespy
+RUN python -m pip install -q --retries 2 picos || echo "no binary picos"
+RUN python -m pip install -q --retries 2 meltano || echo "no binary meltano"
