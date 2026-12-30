@@ -1,0 +1,242 @@
+{
+ "full-consensus": [
+  689,
+  82,
+  50
+ ],
+ "full-events": [
+  867,
+  82,
+  50
+ ],
+ "full-first": [
+  1024,
+  82,
+  50
+ ],
+ "full-full": [
+  0,
+  0,
+  0
+ ],
+ "full-green": [
+  915,
+  82,
+  50
+ ],
+ "full-history": [
+  670,
+  81,
+  50
+ ],
+ "full-local": [
+  670,
+  82,
+  50
+ ],
+ "full-local_edits": [
+  776,
+  82,
+  50
+ ],
+ "full-medoid": [
+  932,
+  82,
+  50
+ ],
+ "full-panel": [
+  279,
+  81,
+  49
+ ],
+ "full-panel_point": [
+  747,
+  82,
+  50
+ ],
+ "full-panel_sim": [
+  472,
+  82,
+  50
+ ],
+ "full-point": [
+  779,
+  82,
+  50
+ ],
+ "full-shortest": [
+  1142,
+  82,
+  50
+ ],
+ "full-simple": [
+  337,
+  82,
+  50
+ ],
+ "full-surface": [
+  787,
+  82,
+  50
+ ],
+ "local-consensus": [
+  1059,
+  82,
+  50
+ ],
+ "local-events": [
+  749,
+  82,
+  50
+ ],
+ "local-first": [
+  1018,
+  82,
+  50
+ ],
+ "local-full": [
+  670,
+  82,
+  50
+ ],
+ "local-green": [
+  849,
+  82,
+  50
+ ],
+ "local-history": [
+  279,
+  80,
+  49
+ ],
+ "local-local": [
+  0,
+  0,
+  0
+ ],
+ "local-local_edits": [
+  430,
+  82,
+  50
+ ],
+ "local-medoid": [
+  873,
+  82,
+  50
+ ],
+ "local-panel": [
+  821,
+  82,
+  50
+ ],
+ "local-panel_point": [
+  948,
+  82,
+  50
+ ],
+ "local-panel_sim": [
+  845,
+  82,
+  50
+ ],
+ "local-point": [
+  948,
+  82,
+  50
+ ],
+ "local-shortest": [
+  1223,
+  82,
+  50
+ ],
+ "local-simple": [
+  674,
+  82,
+  50
+ ],
+ "local-surface": [
+  533,
+  82,
+  50
+ ],
+ "panel-consensus": [
+  647,
+  82,
+  50
+ ],
+ "panel-events": [
+  1013,
+  82,
+  50
+ ],
+ "panel-first": [
+  1027,
+  82,
+  50
+ ],
+ "panel-full": [
+  279,
+  81,
+  49
+ ],
+ "panel-green": [
+  949,
+  82,
+  50
+ ],
+ "panel-history": [
+  831,
+  82,
+  50
+ ],
+ "panel-local": [
+  821,
+  82,
+  50
+ ],
+ "panel-local_edits": [
+  726,
+  82,
+  50
+ ],
+ "panel-medoid": [
+  921,
+  82,
+  50
+ ],
+ "panel-panel": [
+  0,
+  0,
+  0
+ ],
+ "panel-panel_point": [
+  687,
+  82,
+  50
+ ],
+ "panel-panel_sim": [
+  373,
+  82,
+  50
+ ],
+ "panel-point": [
+  720,
+  82,
+  50
+ ],
+ "panel-shortest": [
+  1153,
+  82,
+  50
+ ],
+ "panel-simple": [
+  506,
+  82,
+  50
+ ],
+ "panel-surface": [
+  727,
+  82,
+  50
+ ]
+}
