@@ -1,0 +1,147 @@
+{
+  "any_winner": 872,
+  "flow": {
+    "blank": 24,
+    "large": 109,
+    "old": 2320,
+    "pools": 1295,
+    "positions": 6394,
+    "raw": 8880,
+    "repos": 50,
+    "tasks": 82,
+    "uncompetitive": 33
+  },
+  "independent": false,
+  "mixed": 456,
+  "rates": {
+    "consensus": {
+      "macro": 0.5463777584204413,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 706,
+      "tasks": 82
+    },
+    "events": {
+      "macro": 0.5097851335656214,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 659,
+      "tasks": 82
+    },
+    "first": {
+      "macro": 0.4933144599303136,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 637,
+      "tasks": 82
+    },
+    "full": {
+      "macro": 0.5562354819976771,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 719,
+      "tasks": 82
+    },
+    "green": {
+      "macro": 0.5095891405342625,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 658,
+      "tasks": 82
+    },
+    "history": {
+      "macro": 0.5183289779326364,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 670,
+      "tasks": 82
+    },
+    "local": {
+      "macro": 0.5242668408826946,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 678,
+      "tasks": 82
+    },
+    "local_edits": {
+      "macro": 0.5189895470383276,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 671,
+      "tasks": 82
+    },
+    "medoid": {
+      "macro": 0.5064895470383275,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 654,
+      "tasks": 82
+    },
+    "panel": {
+      "macro": 0.5481054006968641,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 709,
+      "tasks": 82
+    },
+    "panel_point": {
+      "macro": 0.5488095238095239,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 710,
+      "tasks": 82
+    },
+    "panel_sim": {
+      "macro": 0.5527801974448316,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 715,
+      "tasks": 82
+    },
+    "point": {
+      "macro": 0.5442363530778165,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 704,
+      "tasks": 82
+    },
+    "shortest": {
+      "macro": 0.4753121370499419,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 613,
+      "tasks": 82
+    },
+    "simple": {
+      "macro": 0.5504427990708478,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 712,
+      "tasks": 82
+    },
+    "surface": {
+      "macro": 0.5159915795586527,
+      "pools": 1295,
+      "repos": 50,
+      "resolved": 667,
+      "tasks": 82
+    }
+  },
+  "same_text_pool": {
+    "conflicts": 0,
+    "groups": 54,
+    "positions": 130
+  },
+  "same_text_task": {
+    "conflicts": 0,
+    "groups": 52,
+    "positions": 188
+  },
+  "stable": {
+    "consensus": false,
+    "local_edits": true,
+    "medoid": true,
+    "panel_point": false,
+    "panel_sim": false
+  }
+}
