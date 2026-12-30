@@ -2,7 +2,9 @@
 
 同一张评审表给两份修改打了相同的分，一份通过验收，另一份失败。我们从这个现象出发，研究怎样自动找到能区分两份实现的输入，怎样判断哪个结果符合要求，以及把有限的测试机会花在哪里才更容易纠正错误。
 
-**第一次阅读请从[逐轮研究路线](ROADMAP.md)开始。** 接续实验请读[交接说明](HANDOFF.md)，本轮见[第 18 轮报告](scope/REPORT.md)、[调用冲突复核](scope/CALL_REVIEW.md)和[复算说明](scope/REPLAY.md)。
+**第一次阅读请从[逐轮研究路线](ROADMAP.md)开始。** 接续实验请读[交接说明](HANDOFF.md)，本轮见[第 19 轮报告](witness/REPORT.md)、[误换复核](witness/CASES.md)和[复算说明](witness/REPLAY.md)。
+
+**第 19 轮**　40 个新仓库的 55 道真实修复题、643 个同系统候选池中，独立规范驱动的双边裁决相对静态首选救回 16 组、误换 4 组。题均净增 1.890 个百分点，95% 区间为 [−0.252, 4.383]，与同预算先导分歧选测打平。另在 54 题上实际生成两例，让模型看到补丁差异后，能区分首选和其他候选的题数从 14 增到 27，双方都选对 23 题。差异生成提高了见证覆盖，仍缺少选优上的独立增量。
 
 **第 18 轮**　同题实现能帮助预测验收，却可能共同添加用户没有要求的条件。首批 89 仓、35,962 份可计分补丁，两项主比较净增 135、净减 85。简化规则相对两种相似度基线净增 146 和 105，在另外 244 仓的 2,504 份可计分补丁上变为 +11 和 −1。48 个 Python 绑定冲突逐条核对后，只有一个得到题面和实际接口的共同支持，未额外改变判决。
 
@@ -28,7 +30,7 @@
 
 | 入口 | 内容 |
 |---|---|
-| [研究路线](ROADMAP.md) | 从安全补丁评审到通用程序修复的 18 轮问题、证据和转向 |
+| [研究路线](ROADMAP.md) | 从安全补丁评审到通用程序修复的 19 轮问题、证据和转向 |
 | [历史报告](history/)和[计分表](history/tables/) | 旧报告保留当时的结论，部分原始文件只在各轮本地工作目录中 |
 | [第 05 轮原首页](history/05-README.md)与[报告](REPORT.md) | 根目录原有 Python 代码、evidence 和 results 对应的 191 题实验 |
 | [第 13 轮](amplification/) | Java 观测器、测试库构建、排序、协议锁、预测锁、盲测计分及差异样本 |
@@ -38,6 +40,7 @@
 | [第 16 轮](consensus/REPORT.md) | [调研](consensus/RELATED.md)、[共错调查](consensus/PLAN.md)、[配对冻结](consensus/CHALLENGE.md)、[逐实现对照](consensus/effects.csv)及[复算](consensus/REPLAY.md) |
 | [第 17 轮](acceptance/REPORT.md) | [调研](acceptance/RELATED.md)、[机会调查](acceptance/PLAN.md)、[结构扩展](acceptance/EXTENSION.md)、[网格扩展](acceptance/GRID.md)和[复算](acceptance/REPLAY.md) |
 | [第 18 轮](scope/REPORT.md) | [照片对应论文](scope/READING.md)、[调研](scope/RELATED.md)、[首批](scope/PLAN.md)、[独立复验](scope/EXTERNAL.md)、[旁证缩减](scope/thinning.csv)和[复算](scope/REPLAY.md) |
+| [第 19 轮](witness/REPORT.md) | [调研](witness/RELATED.md)、[冻结](witness/PLAN.md)、[生成对照](witness/EXTENSION.md)、[选优](witness/effects.csv)、[分歧](witness/generation_effects.csv)和[复算](witness/REPLAY.md) |
 | [交接说明](HANDOFF.md) | 续跑位置、必须保持的比较条件、尚未解决的问题和下轮记录格式 |
 
 在仓库根目录使用 Python 3.10 或更高版本执行以下命令。下列复核只依赖标准库，需保留 Python 断言。
@@ -52,6 +55,7 @@ python contracts/explain.py check
 python consensus/verify.py
 python -B acceptance/verify.py
 python -B scope/verify.py
+python -B witness/verify.py
 ```
 
-第一项核对第 05 轮的候选、配对及汇总。第二项复算第 13 轮的预算、检出、误拒和方法对比。第三项比较原判决和审计中的两次重算，核对可观测性分母。第四项复算第 14 轮全部预算的配对比较、见证映射和检出上限。原机重放见[第 13 轮审计](amplification/audit13/AUDIT.md)与[第 14 轮复算](relations/REPLAY.md)。第五和第六项复核第 15 轮的输出、统计与证据最小性。第七项复算第 16 轮的参考选择、共同错误和规范化收益。第八项复算第 17 轮的判决、两组同题扩展和历史对照。最后一项从两个已锁定的预测表复算第 18 轮的验收与事后诊断。
+第一项核对第 05 轮的候选、配对及汇总。第二项复算第 13 轮的预算、检出、误拒和方法对比。第三项比较原判决和审计中的两次重算，核对可观测性分母。第四项复算第 14 轮全部预算的配对比较、见证映射和检出上限。原机重放见[第 13 轮审计](amplification/audit13/AUDIT.md)与[第 14 轮复算](relations/REPLAY.md)。第五和第六项复核第 15 轮的输出、统计与证据最小性。第七项复算第 16 轮的参考选择、共同错误和规范化收益。第八项复算第 17 轮的判决、两组同题扩展和历史对照。第九项从两个已锁定的预测表复算第 18 轮的验收与事后诊断。第十项从先导状态与特征集合重建第 19 轮选测，核对两批选择和聚类区间。

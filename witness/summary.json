@@ -1,0 +1,59 @@
+{
+  "audit": {
+    "mixed_pools": 250,
+    "pools": 643,
+    "pools_with_resolved": 411,
+    "prior_wrong": 349,
+    "prior_wrong_with_resolved_alternative": 117,
+    "repos": 40,
+    "same_text_in_pool": {
+      "discordant_groups": 0,
+      "groups": 34,
+      "positions": 74
+    },
+    "same_text_in_task": {
+      "discordant_groups": 0,
+      "groups": 39,
+      "positions": 114
+    },
+    "submissions": 3120,
+    "tasks": 55
+  },
+  "bootstrap": {
+    "cluster": "repo",
+    "order": "sorted repository names",
+    "quantile": "linear",
+    "redraws": 10000,
+    "seed": 1901
+  },
+  "criteria": {
+    "all_five": false,
+    "by_comparator": {
+      "count_guide": false,
+      "first": false,
+      "medoid": false,
+      "split": false,
+      "vote_guide": false
+    }
+  },
+  "panel": {
+    "mixed_pools": 21,
+    "pools": 54,
+    "pools_with_resolved": 31,
+    "prior_wrong": 33,
+    "prior_wrong_with_resolved_alternative": 10,
+    "repos": 39,
+    "same_text_in_pool": {
+      "discordant_groups": 0,
+      "groups": 6,
+      "positions": 13
+    },
+    "same_text_in_task": {
+      "discordant_groups": 0,
+      "groups": 6,
+      "positions": 13
+    },
+    "submissions": 264,
+    "tasks": 54
+  }
+}

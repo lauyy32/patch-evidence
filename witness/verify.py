@@ -5,6 +5,8 @@ from pipeline import load, test
 from audit19 import alternative
 import grade
 import extension
+import mechanism
+import support
 def main():
     os.chdir(Path(__file__).resolve().parent)
     if not __debug__:raise RuntimeError('Run with assertions enabled')
@@ -26,5 +28,7 @@ def main():
         assert set(pilot[k])==(set(pilots) if 'F' in base[k] else set())
     assert dict(alternative(load('execution.json')))==load('sensitivity.json')
     grade.main('verify')
+    mechanism.main(False)
+    support.support()
 if __name__=='__main__':
     main()

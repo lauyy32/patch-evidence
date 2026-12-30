@@ -51,6 +51,8 @@ def comparisons(x,dest,filter_names=None):
     for key in ('guide_vs','vs_medoid'):
         for name,v in x[key].items():
             if key=='vs_medoid' and name=='guide':continue
+            # In panel tables "guide" aliases the arm named by dest.
+            if key=='vs_medoid' and name==dest and dest in ('directed','blind'):continue
             if filter_names is not None and name not in filter_names:continue
             r={col:v[col] for col in ('left','right','repos','tasks','pools','left_resolved','right_resolved','left_macro','right_macro','changed','rescues','losses','delta','loo_min','loo_max','positive_repos','zero_repos','negative_repos')}
             if dest in ('directed','blind'):
