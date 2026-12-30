@@ -1,0 +1,181 @@
+{
+  "direct": {
+    "any_winner": 31,
+    "direct_passed": 26,
+    "pools": 54,
+    "recoverable": 5,
+    "with_winning_F_to_P": 1
+  },
+  "direct_recoverable_pools": {
+    "graphistry__pygraphistry-1107_interface": {
+      "banks": {
+        "blind": {
+          "states": [
+            "PP",
+            "??",
+            "PP",
+            "PP"
+          ],
+          "winning_F_to_P": false
+        },
+        "directed": {
+          "states": [
+            "PP",
+            "P?",
+            "PP",
+            "PP"
+          ],
+          "winning_F_to_P": false
+        },
+        "primary": {
+          "states": [
+            "PPPP",
+            "????",
+            "PPPP",
+            "PPPP"
+          ],
+          "winning_F_to_P": false
+        }
+      },
+      "direct": 1,
+      "winners": [
+        0,
+        2
+      ]
+    },
+    "harumiweb__exstruct-113": {
+      "banks": {
+        "blind": null,
+        "directed": null,
+        "primary": null
+      },
+      "direct": 2,
+      "winners": [
+        1
+      ]
+    },
+    "huggingface__huggingface_hub-4056": {
+      "banks": {
+        "blind": {
+          "states": [
+            "PP",
+            "PP",
+            "PP",
+            "PP",
+            "PP"
+          ],
+          "winning_F_to_P": false
+        },
+        "directed": {
+          "states": [
+            "PP",
+            "PP",
+            "PP",
+            "FP",
+            "PP"
+          ],
+          "winning_F_to_P": false
+        },
+        "primary": {
+          "states": [
+            "PPPP",
+            "PPPP",
+            "PPPP",
+            "PPPP",
+            "PPPP"
+          ],
+          "winning_F_to_P": false
+        }
+      },
+      "direct": 4,
+      "winners": [
+        3
+      ]
+    },
+    "meltano__meltano-9950": {
+      "banks": {
+        "blind": {
+          "states": [
+            "FP",
+            "PP",
+            "FP",
+            "FF",
+            "PP"
+          ],
+          "winning_F_to_P": true
+        },
+        "directed": {
+          "states": [
+            "FP",
+            "PP",
+            "FP",
+            "FP",
+            "PP"
+          ],
+          "winning_F_to_P": true
+        },
+        "primary": {
+          "states": [
+            "PFPF",
+            "PFPP",
+            "PFPF",
+            "PFPF",
+            "PFPP"
+          ],
+          "winning_F_to_P": true
+        }
+      },
+      "direct": 0,
+      "winners": [
+        1,
+        2
+      ]
+    },
+    "vprusso__toqito-1484_interface": {
+      "banks": {
+        "blind": null,
+        "directed": null,
+        "primary": null
+      },
+      "direct": 3,
+      "winners": [
+        0
+      ]
+    }
+  },
+  "medoid": {
+    "executed": 92,
+    "no_winning_contrast": 63,
+    "pp_both_traced": 49,
+    "pp_entire_pool_passed": 43,
+    "recoverable": 117
+  },
+  "no_contrast_patterns": {
+    "FF": 3,
+    "FP": 7,
+    "PP": 51,
+    "incomplete": 2
+  },
+  "whole_patch_replay": {
+    "base": 50,
+    "count_guide": {
+      "early_including_fixed": 1345,
+      "early_target": 1001,
+      "full_including_fixed": 2692,
+      "full_target": 2348,
+      "saved": 1347,
+      "tasks_with_savings": 37,
+      "verified_pools": 643
+    },
+    "guide": {
+      "early_including_fixed": 1296,
+      "early_target": 952,
+      "full_including_fixed": 2692,
+      "full_target": 2348,
+      "saved": 1396,
+      "tasks_with_savings": 38,
+      "verified_pools": 643
+    },
+    "pilot": 294
+  }
+}
