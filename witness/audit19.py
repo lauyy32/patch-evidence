@@ -66,8 +66,10 @@ def alternative(audit):
             clean=prepare(k,s,pool,shadow,values,pilots[k],base[k],cases)
             numeric=prepare(k,s,pool,g['shadow'],values,ps,orig,cases)
             raw=[obs[k].get(a['h'],[]) for a in pool]
+            normalized=decisions(numeric,[data.get(a['h'],[]) for a in pool])
             results[s]=dict(no_duplicate=decisions(clean,raw)['guide'],
-                  numeric=decisions(numeric,[data.get(a['h'],[]) for a in pool])['guide'],
+                  numeric=normalized['guide'],numeric_split=normalized['split'],
+                  numeric_count=normalized['count_guide'],numeric_all=normalized['all'],
                   complete_vote=strict_vote(pp[k][s],raw))
         yield k,results
 def run_audit():
