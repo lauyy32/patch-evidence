@@ -1,0 +1,14 @@
+{
+  "ceiling_checks": 1684,
+  "changed": 57,
+  "different_simple": 0,
+  "different_specs": 0,
+  "explicit_negative_fixed_full": 13,
+  "explicit_negative_reinvest_pairwise": 6,
+  "frozen_checks": 2996,
+  "full_checks": 3703,
+  "old_explicit_held": 0,
+  "old_missing": 57,
+  "old_success": 0,
+  "old_ungraded": 1
+}
