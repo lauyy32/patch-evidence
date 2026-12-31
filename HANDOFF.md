@@ -1,4 +1,14 @@
-# 实验交接 · 第 20 轮跨系统选优已揭盲
+# 实验交接 · 第 21 轮已完成
+
+先读[第 21 轮报告](arbitration/REPORT.md)、[冻结方案](arbitration/PLAN.md)、[成本比较](arbitration/economy_effects.csv)和[复算](arbitration/REPLAY.md)。仓库根目录运行 `python -B arbitration/test_round21.py`、`python -B arbitration/grade.py` 和 `python -B arbitration/economy.py`。本机原始分片在 D:/round19/raw，数值输入和重放副本在 D:/round21。
+
+**当前结论**　CSPA 学习版未超过同信息直接学习，完整系统在主迁移、保留和费用批都低于历史最强重复。保留简单强基线。按需参照的距离界可以提前停止，费用批比普通票差规则独立节省 0.449 美元 [0.322, 0.588]，保持指定投票结果不变。这是主结果之后开发的成本方法。接口见 [operate.py](arbitration/operate.py)。仅在新增补丁不能赢得提交资格时，才可直接使用固定候选的停止证明。已经共享生成的补丁没有可节约的推理费。
+
+**数据状态**　春季 110 题和多语言全部 111 题均已用于第 21 轮。多语言由 82 题主迁移、27 题保留和 2 题重合组成，保留仓在更早记录出现过。费用批复用春季 110 题，不能另加。今后排重在 selection/prepare.py 的历史键上并入两期完整仓名，另外核查改名和同源。勿再把这批题当成新验证集。
+
+**优先判断**　停止旧排序器的变体搜索。下一轮须区分按需购买与已共享的成本，检验当新增补丁本身可提交时，是否仍能在强重复和强提前停止对照上保住收益。不要把维持指定投票结果写成超过最强生成器。新证据应来自新任务或独立调用记录。
+
+## 第 20 轮跨系统选优已揭盲
 
 先读[第 20 轮报告](selection/REPORT.md)、[主比较](selection/effects.csv)、[使用与重建](selection/REPLAY.md)和[第 19 轮机会复盘](selection/RETROSPECTIVE.md)。在仓库根目录运行 `python -B selection/grade.py` 和 `python -B selection/retrospective.py`。五次重组需 NumPy，运行 `python -B selection/budget.py`。本机原始分片在 D:/round19/raw，独立重放副本和中间产物在 D:/round20。
 
