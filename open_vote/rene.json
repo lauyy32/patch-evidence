@@ -1,0 +1,51 @@
+{
+  "version_pairs": 82,
+  "identical": 18,
+  "aligned": 17,
+  "aligned_paired_correct": 0,
+  "qwen7b_repairs": 8,
+  "upstream_accepted": 8,
+  "reconstructed_pair_correct": 2,
+  "summary_ablation": [
+    {
+      "configuration": "Qwen 7B",
+      "pairs": "17",
+      "matched_verdicts": "34",
+      "correct_with_summary": "0",
+      "correct_without_summary": "1",
+      "changed_verdicts": "27",
+      "gained_pairs": "1",
+      "lost_pairs": "0"
+    },
+    {
+      "configuration": "Qwen 14B",
+      "pairs": "17",
+      "matched_verdicts": "34",
+      "correct_with_summary": "0",
+      "correct_without_summary": "0",
+      "changed_verdicts": "2",
+      "gained_pairs": "0",
+      "lost_pairs": "0"
+    },
+    {
+      "configuration": "DeepSeek Flash 1017",
+      "pairs": "17",
+      "matched_verdicts": "34",
+      "correct_with_summary": "6",
+      "correct_without_summary": "8",
+      "changed_verdicts": "5",
+      "gained_pairs": "3",
+      "lost_pairs": "1"
+    },
+    {
+      "configuration": "Gemma 4 31B",
+      "pairs": "17",
+      "matched_verdicts": "34",
+      "correct_with_summary": "5",
+      "correct_without_summary": "5",
+      "changed_verdicts": "5",
+      "gained_pairs": "1",
+      "lost_pairs": "1"
+    }
+  ]
+}

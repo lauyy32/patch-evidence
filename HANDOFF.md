@@ -1,4 +1,12 @@
-# 实验交接 · 第 21 轮已完成
+# 实验交接 · 第 22 轮已完成
+
+先读[阶段报告](open_vote/REPORT.md)、[证明](open_vote/PROOF.md)、[相关工作](open_vote/RELATED.md)与[复算](open_vote/REPLAY.md)。本地核查副本在 D:/round22/replica。入口 [pick.py](open_vote/pick.py) 支持回调式按需生成，允许所有有效提交胜出。费用表以真实轨迹离线回放，未发起付费模型调用。
+
+**关键结果**　主计划为八配置按历史成绩降序、各一次、相似度加历史分。相对跑满省 0.868 美元，相对强三角界省 0.073 美元。强重复五次相对跑满省 0.167 美元，相对强三角界仅再省 0.009 美元且区间含零。七种方案共 7,665 次选择全部保持原位置。两种主计划 2,190 次逐一构造停止前一格的分歧后缀。已在这批回放达到固定顺序、任意后续编辑集合、保证相同选择三项约束下的最早位置。继续调整同一停止界无法再提前。
+
+**后续价值**　所有数据沿用上轮已揭盲批，历史保留批亦然。不能重复作为新盲测。若回到 [ICPC RENE](https://github.com/lauyy32/icpc-rene-patch-judgments)，应固定总开销，把省下的调用用于独立行为核验，同题比较少放过多少错误补丁、额外拦下多少正确补丁。先确认真实按需工作流存在未购买的调用。考虑不同的信息或验证任务时重新定义保证，不能把相同投票赢家当成安全结论。
+
+## 第 21 轮交接
 
 先读[第 21 轮报告](arbitration/REPORT.md)、[冻结方案](arbitration/PLAN.md)、[成本比较](arbitration/economy_effects.csv)和[复算](arbitration/REPLAY.md)。仓库根目录运行 `python -B arbitration/test_round21.py`、`python -B arbitration/grade.py` 和 `python -B arbitration/economy.py`。本机原始分片在 D:/round19/raw，数值输入和重放副本在 D:/round21。
 
