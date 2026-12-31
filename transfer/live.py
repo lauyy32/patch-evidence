@@ -51,7 +51,7 @@ def state(v,n):
     if not all(any(x[4] for x in a) for a in v):return '?'*n
     return ''.join(x[0] if x[:3]==y[:3] else '?' for x,y in zip(*v))
 
-def launch(task,local,cache):
+def launch(task,local,cache,worker=None):
     t,picks=task
     assert re.fullmatch(r'[\w.-]+',t)
     card,n,m=amplify(t)
@@ -66,17 +66,20 @@ def launch(task,local,cache):
          '--cap-drop','ALL','--security-opt','no-new-privileges','--pids-limit','64','--memory','1152m','--cpus','1.25',
          '--tmpfs','/tmp:rw,nosuid,nodev,size=450m,mode=1777',
          '-e','PYTHONHASHSEED=12','-e','PYTHONDONTWRITEBYTECODE=1','-e','HOME=/tmp','-e','OPENBLAS_NUM_THREADS=1','-e','OMP_NUM_THREADS=1',
-         '-v',str(src.resolve())+':/input.tgz:ro','-v',str(W/'worker.py')+':/worker.py:ro',
+         '-v',str(src.resolve())+':/input.tgz:ro','-v',str(worker or W/'worker.py')+':/worker.py:ro',
          'patch-evidence19:final','python','-B','/worker.py']
     start=time.perf_counter()
     res=subprocess.run(cmd,input=json.dumps(dict(card=card,patches=patches)).encode(),capture_output=True,timeout=350)
     if res.returncode:raise RuntimeError(t,res.stderr[-240:])
     observations=dict(json.loads(s) for s in res.stdout.splitlines())
-    assert set(observations)==set(keys)
+    if worker:
+        assert list(observations)==keys[:len(observations)]
+        assert len(observations)==len(keys) or state(observations[keys[len(observations)-1]],n+m)=='P'*(n+m)
+    else:assert set(observations)==set(keys)
     row=dict(task=t,n=n,new=m,sec=round(time.perf_counter()-start,4),hash=digest(card),
              observations={h:state(v,n+m) for h,v in observations.items()})
     result.write_bytes(json.dumps(row).encode())
-    print(t,len(keys),row['sec'],flush=True)
+    print(t,len(observations),row['sec'],flush=True)
 
 if __name__=='__main__':
     local,cache=map(Path,sys.argv[1:])
