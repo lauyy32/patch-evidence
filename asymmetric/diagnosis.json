@@ -1,0 +1,83 @@
+{
+  "auc": {
+    "log_after_edit_calls": 0.5071741729772817,
+    "log_after_edit_green": 0.5101634117178159,
+    "log_after_edit_red": 0.49322439218812275,
+    "log_after_edit_unknown": 0.5015942606616182,
+    "log_edit_calls": 0.5164408130729374,
+    "log_final_edit_green": 0.5155440414507773,
+    "log_green_calls": 0.5310880829015544,
+    "log_green_fraction": 0.5061777600637705,
+    "log_green_to_red": 0.5012953367875648,
+    "log_last_green": 0.522718214428059,
+    "log_last_red": 0.4990035870864886,
+    "log_last_unknown": 0.4899362295735353,
+    "log_max_tests_passed": 0.5324830609804703,
+    "log_production_writes": 0.5147469111199681,
+    "log_red_calls": 0.5114587485053806,
+    "log_red_to_green": 0.5038860103626943,
+    "log_test_calls": 0.5323834196891192,
+    "log_test_distinct": 0.5254085292945396,
+    "log_test_seen": 0.5116580310880829,
+    "log_tested_after_edit": 0.5048824232762057,
+    "log_tested_before_edit": 0.49691111996811477,
+    "log_unknown_calls": 0.5226185731367079,
+    "omit_out_edit": 0.3248306098047031,
+    "shape_added": 0.5640693503387804,
+    "shape_deleted": 0.5569948186528497,
+    "shape_distinct": 0.5457353527301714,
+    "shape_files": 0.5159426066161817,
+    "shape_hunks": 0.5404543642885612,
+    "shape_minus": 0.5594858509366282,
+    "shape_other": 0.4998007174172977,
+    "shape_plus": 0.5881825428457553,
+    "shape_size": 0.5734356317257872,
+    "shape_tests": 0.49910322837783977,
+    "sim_in_edit": 0.5761259465922678,
+    "sim_out_edit": 0.6288361897170187
+  },
+  "dev_rows": 17458,
+  "mixed": 5018,
+  "multi": {
+    "larger": 715,
+    "mixed": 1219,
+    "nonempty_pass_subset": 3,
+    "nonempty_pass_superset": 12,
+    "pass_subset": 5,
+    "pass_superset": 30,
+    "smaller": 482
+  },
+  "paid": {
+    "larger": 622,
+    "mixed": 1098,
+    "nonempty_pass_subset": 3,
+    "nonempty_pass_superset": 21,
+    "pass_subset": 7,
+    "pass_superset": 31,
+    "smaller": 445
+  },
+  "reserve": {
+    "larger": 248,
+    "mixed": 418,
+    "nonempty_pass_superset": 3,
+    "pass_superset": 3,
+    "smaller": 162
+  },
+  "size": {
+    "different": [
+      216753,
+      129493,
+      5355
+    ],
+    "same": [
+      2823,
+      2086,
+      109
+    ],
+    "task": [
+      219576,
+      131579,
+      5464
+    ]
+  }
+}
