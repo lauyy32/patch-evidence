@@ -1,0 +1,4 @@
+target,method,n,repos,passed,delta,gain,harm,pp,lo,hi,loo,tokens,queries,generated,saved
+exact_crc,legacy,1124,719,701,2,18,16,0.1779,-0.8022,1.1776,0.089,324625155,2752,5730,33.7466
+exact_crc,exact_crc,1124,719,703,0,0,0,0.0,0.0,0.0,0.0,297703393,3187,5178,39.2411
+exact_crc,full,1124,719,706,-3,39,42,-0.2669,-1.8886,1.3423,-0.446,489974825,2697,8794,0.0
