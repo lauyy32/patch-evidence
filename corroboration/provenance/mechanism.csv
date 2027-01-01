@@ -1,0 +1,6 @@
+group,n,repos,more_tests,measured,distinguishes,switches,wins,losses,wins_both
+previous,650,431,74,591,241,0,0,0,0
+scope,65,57,65,59,20,3,3,0,3
+import_only,100,94,100,92,37,13,10,0,10
+no_match,243,219,0,0,0,0,0,0,0
+no_regression,66,60,0,0,0,0,0,0,0
