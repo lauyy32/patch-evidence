@@ -1,0 +1,7 @@
+task,base,hashes,tp,fp,fn,tn
+marshmallow-code__marshmallow-2925_interface,FFPP,52,21,0,2,29
+pypa__build-1027,PFFF,59,4,4,6,45
+raullenchai__rapid-mlx-227,FFFF,51,19,2,0,30
+raullenchai__rapid-mlx-228,FFFP,46,18,0,0,28
+raullenchai__rapid-mlx-289,FPFF,60,37,8,7,8
+sqlfluff__sqlfluff-7615,PFFP,55,3,0,0,52

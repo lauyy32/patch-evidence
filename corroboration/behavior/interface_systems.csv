@@ -1,0 +1,14 @@
+panel,system,n,static_ao,old_ao,naive_ao,gate_ao,gate_ptv
+single,claude-sonnet-4-6-tools-2026,54,28,28,28,30,30
+single,deepseek-v4-flash,54,22,23,23,23,23
+single,deepseek-v4-pro-tools-no-demo,54,23,25,25,26,26
+single,gemini-3-5-flash-tools,54,31,31,31,32,32
+single,glm-47-tools-no-demo,55,22,24,24,25,26
+single,glm-51-tools-no-demo,54,27,28,29,31,31
+single,gpt-54-2026-03-05-medium-tools-2026,55,34,35,36,37,37
+single,kimi-k26-tools-no-demo,55,29,30,30,30,29
+single,mimo-v2.5-pro,53,23,23,23,26,26
+single,minimax-m3-tools-2026,53,29,30,31,30,30
+single,qwen-36-moe-35b,53,16,20,20,20,20
+single,qwen35-397b-a17b-tools-no-demo,49,18,20,20,20,20
+multi,multi,55,31,29,33,34,32

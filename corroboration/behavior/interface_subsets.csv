@@ -1,0 +1,8 @@
+panel,subset,n,old_ao,gate_ao
+single,old_disagreements,69,24,37
+single,without_2_initial_cases,620,315,322
+single,without_rapid_mlx,598,292,297
+single,no_multi_digests,201,98,102
+multi,old_disagreements,6,1,6
+multi,without_2_initial_cases,53,29,32
+multi,without_rapid_mlx,51,27,30
