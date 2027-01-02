@@ -1,0 +1,338 @@
+[
+ {
+  "instance_id": "Bachmann1234__diff_cover-277",
+  "repo": "Bachmann1234/diff_cover",
+  "base_commit": "d9efc6c0e5f1c94a25d0772d149d08ecb2542aa1",
+  "path": "diff_cover/violationsreporters/violations_reporter.py"
+ },
+ {
+  "instance_id": "EmilStenstrom__conllu-35",
+  "repo": "EmilStenstrom/conllu",
+  "base_commit": "6da39c07ccafc4c280f10eb51b12165472a609a9",
+  "path": "conllu/parser.py"
+ },
+ {
+  "instance_id": "EmilStenstrom__conllu-64",
+  "repo": "EmilStenstrom/conllu",
+  "base_commit": "e9c8f2c6ab390c706680c6077d344cecffb71397",
+  "path": "conllu/serializer.py"
+ },
+ {
+  "instance_id": "FactoryBoy__factory_boy-1067",
+  "repo": "FactoryBoy/factory_boy",
+  "base_commit": "7ed1e5417e06c3d83e0495a67508b3868de53823",
+  "path": "factory/declarations.py"
+ },
+ {
+  "instance_id": "Knio__pynmea2-124",
+  "repo": "Knio/pynmea2",
+  "base_commit": "2dab8f59045365463a33013cd1f95140943193fd",
+  "path": "pynmea2/types/proprietary/ash.py"
+ },
+ {
+  "instance_id": "Krukov__cashews-171",
+  "repo": "Krukov/cashews",
+  "base_commit": "0b64ec98052f6dcbb3be0962ff2b8f54b96f076d",
+  "path": "cashews/wrapper/tags.py"
+ },
+ {
+  "instance_id": "aio-libs__aiocache-795",
+  "repo": "aio-libs/aiocache",
+  "base_commit": "a6a131ecd33862a3406d03514e9e1031612301ef",
+  "path": "aiocache/factory.py"
+ },
+ {
+  "instance_id": "ameily__cincoconfig-26",
+  "repo": "ameily/cincoconfig",
+  "base_commit": "a4efa8aeb094899216ca505d493fc3e2ed88f7ab",
+  "path": "cincoconfig/fields.py"
+ },
+ {
+  "instance_id": "asottile__setup-cfg-fmt-107",
+  "repo": "asottile/setup-cfg-fmt",
+  "base_commit": "1663a68ea45ed764f22ff1415edaea28ccbe118d",
+  "path": "setup_cfg_fmt.py"
+ },
+ {
+  "instance_id": "asottile__setup-cfg-fmt-41",
+  "repo": "asottile/setup-cfg-fmt",
+  "base_commit": "d6dc55e3b6e5b77c93f9641b6c7cbead7e6cfa8f",
+  "path": "setup_cfg_fmt.py"
+ },
+ {
+  "instance_id": "awelzel__flake8-gl-codeclimate-15",
+  "repo": "awelzel/flake8-gl-codeclimate",
+  "base_commit": "91c89ebe0c455815653bc66e5e75e6a80e51d4de",
+  "path": "flake8_gl_codeclimate/__init__.py"
+ },
+ {
+  "instance_id": "barrust__pyspellchecker-132",
+  "repo": "barrust/pyspellchecker",
+  "base_commit": "35b2c4e1f4c8c50da9f7e30b7370c62847c4f513",
+  "path": "spellchecker/spellchecker.py"
+ },
+ {
+  "instance_id": "btel__svg_utils-62",
+  "repo": "btel/svg_utils",
+  "base_commit": "4b7720391336de6a868fcb1d28eddf9a4759616d",
+  "path": "src/svgutils/transform.py"
+ },
+ {
+  "instance_id": "coddingtonbear__python-measurement-41",
+  "repo": "coddingtonbear/python-measurement",
+  "base_commit": "b6e1c9f4f1d24906cfc2106d5d9bf5c866a6e775",
+  "path": "measurement/base.py"
+ },
+ {
+  "instance_id": "dalibo__pgtoolkit-156",
+  "repo": "dalibo/pgtoolkit",
+  "base_commit": "5c45afe24123a1813a62b8abe2759fca83fdc0ae",
+  "path": "pgtoolkit/conf.py"
+ },
+ {
+  "instance_id": "datafolklabs__cement-559",
+  "repo": "datafolklabs/cement",
+  "base_commit": "775fc4d933a4674f131418671c87f79944778e13",
+  "path": "cement/ext/ext_configparser.py"
+ },
+ {
+  "instance_id": "fabfuel__circuitbreaker-67",
+  "repo": "fabfuel/circuitbreaker",
+  "base_commit": "646651337a3034062b2cf4889e2090c1ba19b61c",
+  "path": "circuitbreaker.py"
+ },
+ {
+  "instance_id": "fnl__syntok-17",
+  "repo": "fnl/syntok",
+  "base_commit": "10ee9b1525a513ae0fb08762b91beb24a26389ca",
+  "path": "syntok/tokenizer.py"
+ },
+ {
+  "instance_id": "globocom__m3u8-125",
+  "repo": "globocom/m3u8",
+  "base_commit": "6a97b296fabfd32cd2731f4ec94cd014ee272d25",
+  "path": "m3u8/parser.py"
+ },
+ {
+  "instance_id": "glotzerlab__rowan-10",
+  "repo": "glotzerlab/rowan",
+  "base_commit": "a6b947397e1de6797cfac144b0fa9e410c75c683",
+  "path": "rowan/functions.py"
+ },
+ {
+  "instance_id": "googlemaps__google-maps-services-python-374",
+  "repo": "googlemaps/google-maps-services-python",
+  "base_commit": "adf9cdeeb8eae5e1c07716b2138be2174e5972dd",
+  "path": "googlemaps/maps.py"
+ },
+ {
+  "instance_id": "graphql-python__graphene-751",
+  "repo": "graphql-python/graphene",
+  "base_commit": "7bd77a0817677656e2ed8e8ac235ab5e8d557487",
+  "path": "graphene/relay/node.py"
+ },
+ {
+  "instance_id": "graphql-python__graphene-752",
+  "repo": "graphql-python/graphene",
+  "base_commit": "332214ba9c545b6d899e181a34666540f02848fe",
+  "path": "graphene/types/inputobjecttype.py"
+ },
+ {
+  "instance_id": "ilevkivskyi__com2ann-58",
+  "repo": "ilevkivskyi/com2ann",
+  "base_commit": "6fa4c021c8b1cec27ccd8c900c0ddea7faab91bb",
+  "path": "src/com2ann.py"
+ },
+ {
+  "instance_id": "ilevkivskyi__typing_inspect-74",
+  "repo": "ilevkivskyi/typing_inspect",
+  "base_commit": "d1d46f4c2429dd0a60f902fa7b728d67bb2d1582",
+  "path": "typing_inspect.py"
+ },
+ {
+  "instance_id": "ilevkivskyi__typing_inspect-94",
+  "repo": "ilevkivskyi/typing_inspect",
+  "base_commit": "b24da20b0f137e00cd8c511843ff52cb92dcf470",
+  "path": "typing_inspect.py"
+ },
+ {
+  "instance_id": "jbasko__configmanager-96",
+  "repo": "jbasko/configmanager",
+  "base_commit": "dbdd2467741f0875fca53d0062f4dca1f307df8a",
+  "path": "configmanager/managers.py"
+ },
+ {
+  "instance_id": "kaste__mockito-python-54",
+  "repo": "kaste/mockito-python",
+  "base_commit": "699294f903025623a241a0259cf4c770614c61f2",
+  "path": "mockito/mocking.py"
+ },
+ {
+  "instance_id": "kerrickstaley__genanki-89",
+  "repo": "kerrickstaley/genanki",
+  "base_commit": "6ceffc1b707ad67efa2adf4534d143a142487df8",
+  "path": "genanki/note.py"
+ },
+ {
+  "instance_id": "kinegratii__borax-21",
+  "repo": "kinegratii/borax",
+  "base_commit": "f9e51116e04eb9539e54e0db1e321b6e40200903",
+  "path": "borax/calendars/lunardate.py"
+ },
+ {
+  "instance_id": "mathandy__svgpathtools-170",
+  "repo": "mathandy/svgpathtools",
+  "base_commit": "c84c897bf2121ed86ceed45b4e027785351c2fd5",
+  "path": "svgpathtools/document.py"
+ },
+ {
+  "instance_id": "modern-python__that-depends-118",
+  "repo": "modern-python/that-depends",
+  "base_commit": "3657c23eb199b49e2e535a109c82fd57c4f4d6ee",
+  "path": "that_depends/providers/object.py"
+ },
+ {
+  "instance_id": "mps-gmbh__hl7-parser-22",
+  "repo": "mps-gmbh/hl7-parser",
+  "base_commit": "30d03f9dbd51866f0217f098db73b3ae5bfb4950",
+  "path": "hl7parser/hl7_data_types.py"
+ },
+ {
+  "instance_id": "nackjicholson__aiosql-25",
+  "repo": "nackjicholson/aiosql",
+  "base_commit": "b9b5c03999106f5bdd6543f8c3e0a820dc338eeb",
+  "path": "aiosql/query_loader.py"
+ },
+ {
+  "instance_id": "pappasam__toml-sort-36",
+  "repo": "pappasam/toml-sort",
+  "base_commit": "48da498f0d8ea5f31729f28a83f4ee2ae72e0d64",
+  "path": "toml_sort/tomlsort.py"
+ },
+ {
+  "instance_id": "piotrmaslanka__satella-11",
+  "repo": "piotrmaslanka/satella",
+  "base_commit": "5fa0a67e4d35431f2f54740ba8fcfbd7f6d8bc59",
+  "path": "satella/coding/recast_exceptions.py"
+ },
+ {
+  "instance_id": "pri22296__beautifultable-37",
+  "repo": "pri22296/beautifultable",
+  "base_commit": "d3e55f597be47dbfb245768d23a0176c1b059f1e",
+  "path": "beautifultable/beautifultable.py"
+ },
+ {
+  "instance_id": "python-trio__outcome-18",
+  "repo": "python-trio/outcome",
+  "base_commit": "4ec1933665061a13aec147f0baeff3d180b2cb27",
+  "path": "src/outcome/_async.py"
+ },
+ {
+  "instance_id": "python__cherry-picker-110",
+  "repo": "python/cherry-picker",
+  "base_commit": "c7a504fef3e261aa3c5f22acb96604c86ce96d81",
+  "path": "cherry_picker/cherry_picker.py"
+ },
+ {
+  "instance_id": "rayokota__jsonata-python-14",
+  "repo": "rayokota/jsonata-python",
+  "base_commit": "3baa4833bc6eb737df3ed9784f492e8273ee3534",
+  "path": "src/jsonata/tokenizer.py"
+ },
+ {
+  "instance_id": "robotpy__robotpy-cppheaderparser-42",
+  "repo": "robotpy/robotpy-cppheaderparser",
+  "base_commit": "dd564dda795c3b78fc4843a80a5906577533521d",
+  "path": "CppHeaderParser/CppHeaderParser.py"
+ },
+ {
+  "instance_id": "scikit-hep__vector-444",
+  "repo": "scikit-hep/vector",
+  "base_commit": "06a733784d8df77d2fe4ad0f87051f725fd6a831",
+  "path": "src/vector/backends/object.py"
+ },
+ {
+  "instance_id": "scrapy__w3lib-202",
+  "repo": "scrapy/w3lib",
+  "base_commit": "fb705667f38bfb93384a23fe8aca7efe532b8b47",
+  "path": "w3lib/html.py"
+ },
+ {
+  "instance_id": "scrapy__w3lib-77",
+  "repo": "scrapy/w3lib",
+  "base_commit": "8e19741b6b004d6248fb70b525255a96a1eb1ee6",
+  "path": "w3lib/html.py"
+ },
+ {
+  "instance_id": "tarioch__xirr-15",
+  "repo": "tarioch/xirr",
+  "base_commit": "9d046ac2db139ed311fc146ff1a7feae22e549d1",
+  "path": "src/xirr/math.py"
+ },
+ {
+  "instance_id": "terrencepreilly__darglint-24",
+  "repo": "terrencepreilly/darglint",
+  "base_commit": "3e8a1d23cf5f9a007094b34a984d5041631d2906",
+  "path": "darglint/integrity_checker.py"
+ },
+ {
+  "instance_id": "terryyin__lizard-144",
+  "repo": "terryyin/lizard",
+  "base_commit": "1933addc0f0d4febb8b2273048f81556c0062d61",
+  "path": "lizard_languages/clike.py"
+ },
+ {
+  "instance_id": "terryyin__lizard-191",
+  "repo": "terryyin/lizard",
+  "base_commit": "48de756b52b92705f2127353b54d5a4ddac71187",
+  "path": "lizard_languages/clike.py"
+ },
+ {
+  "instance_id": "terryyin__lizard-370",
+  "repo": "terryyin/lizard",
+  "base_commit": "3c4488aed0e5b737486b5ff30b91f2747f904250",
+  "path": "lizard_languages/clike.py"
+ },
+ {
+  "instance_id": "tophat__syrupy-607",
+  "repo": "tophat/syrupy",
+  "base_commit": "a472b447c15e4200693a6f6011a6ac07d6f8caa5",
+  "path": "src/syrupy/location.py"
+ },
+ {
+  "instance_id": "tophat__syrupy-710",
+  "repo": "tophat/syrupy",
+  "base_commit": "b831ee21b54f0b0dd287a7a0c6e138d6b553f26b",
+  "path": "src/syrupy/extensions/single_file.py"
+ },
+ {
+  "instance_id": "tophat__syrupy-761",
+  "repo": "tophat/syrupy",
+  "base_commit": "eb3183d3fc0da739d8909272a400fdaa722c2faa",
+  "path": "src/syrupy/extensions/single_file.py"
+ },
+ {
+  "instance_id": "unt-libraries__edtf-validate-29",
+  "repo": "unt-libraries/edtf-validate",
+  "base_commit": "7648c3f1c7ce3a8fd8b398fc121c9a29d62f9649",
+  "path": "edtf_validate/valid_edtf.py"
+ },
+ {
+  "instance_id": "vidstige__ar-17",
+  "repo": "vidstige/ar",
+  "base_commit": "e0275f79281c1cc5d9f3f4622b8de3f76cf95a42",
+  "path": "ar/archive.py"
+ },
+ {
+  "instance_id": "xarg__kuku-4",
+  "repo": "xarg/kuku",
+  "base_commit": "be65d1b83cc3725cf7fbce16069559bd2e5cef93",
+  "path": "kuku/dump.py"
+ },
+ {
+  "instance_id": "xgi-org__xgi-525",
+  "repo": "xgi-org/xgi",
+  "base_commit": "4667614997c49978f63997d093bfac14b09e71b4",
+  "path": "xgi/stats/edgestats.py"
+ }
+]
