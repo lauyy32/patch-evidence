@@ -1,4 +1,14 @@
-# 实验交接 · 第 29 轮
+# 实验交接 · 第 30 轮
+
+[主报告](field/REPORT.md) · [论文结构与 ASE 判断](field/PAPER.md) · [评审复验](field/REVIEW.md) · [复算入口](field/REPLAY.md) · [理论](convergence/PROOF.md)
+
+**第 29 轮提出的独立实机实验已完成。** 协议 5b66deb，执行器 790bea8，附加对照 7bccc7f，验收前决策锁 5b3107d。30 题全部揭盲。冻结策略真实运行，固定一至八份与两条简易自适应对照按同流计量。主策略与跑满均过 12 题，服务时间 215.22 对 267.21 秒。固定四份和首个旧回归通过就停成本更低，质量相同。5 题无有效提交，均保留在分母中。完整预算和主策略共同漏掉两道有解题。
+
+**保留一个算法主张。** 有损的生成早停用仓级正损失校准，保持动作的回归剪枝给出单批最坏查询下界。历史 1,124 题主表和新仓实机表分开。历史损失 40 题中的 24 题在停机前已有合格补丁。这是揭盲后的机会分析，未改阈值。按这一结构写主会稿件，停止在现有数据上继续找公式、挑子集或改终点。
+
+**根目录复算。** 依次执行 `python -B convergence/replay.py`、`python -B field/replay.py`、`python -B field/ceiling.py` 和 `python -B field/opportunity.py`。需要重新执行上游测试时按复验说明重建环境。本机工作目录为 D:/round30。旧轮的优先级说明仅记录当时的决策。
+
+## 第 29 轮交接（历史）
 
 [当前主线](convergence/PAPER.md) · [主报告](convergence/REPORT.md) · [证明](convergence/PROOF.md) · [外部交叉复验](convergence/REVIEW.md) · [复算](convergence/REPLAY.md)
 
