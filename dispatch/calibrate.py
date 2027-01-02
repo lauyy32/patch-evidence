@@ -14,7 +14,8 @@ def threshold(records,alpha):
     for repo,full,prefixes in records:groups[repo][critical(full,prefixes)]+=1
     events=defaultdict(Fraction);events[0]=Fraction(0)
     for row in groups.values():
-        for c,count in row.items():events[c]+=Fraction(count,sum(row.values()))
+        count_total=sum(row.values())
+        for c,count in row.items():events[c]+=Fraction(count,count_total)
     g=len(groups);remaining=Fraction(g)
     for c,w in sorted(events.items()):
         remaining-=w
